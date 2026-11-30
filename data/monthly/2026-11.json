@@ -1,5 +1,78 @@
 [
  {
+  "id": "tdnet-1298502",
+  "date": "2026-11-30",
+  "time": "12:15",
+  "code": "9941",
+  "name": "太洋物産株式会社",
+  "exch": "東",
+  "title": "会社分割による持株会社体制への移行に伴う吸収分割契約の締結に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261129587995.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "会社分割"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1298499",
+  "date": "2026-11-30",
+  "time": "12:00",
+  "code": "5592",
+  "name": "株式会社くすりの窓口",
+  "exch": "東",
+  "title": "自己株式取得に係る事項の決定に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261127587603.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1298483",
+  "date": "2026-11-30",
+  "time": "10:00",
+  "code": "2901",
+  "name": "株式会社ウェルディッシュ",
+  "exch": "東",
+  "title": "2026年８月期有価証券報告書の提出期限延長に係る承認申請書提出のお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261130588272.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1298478",
+  "date": "2026-11-30",
+  "time": "08:30",
+  "code": "2503",
+  "name": "キリンホールディングス株式会社",
+  "exch": "東",
+  "title": "（開示事項の経過）Jamieson Wellness Inc.の株式取得（完全子会社化）完了について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261127587934.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得",
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
   "id": "tdnet-1298463",
   "date": "2026-11-27",
   "time": "18:00",

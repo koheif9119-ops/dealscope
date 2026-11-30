@@ -1,6 +1,79 @@
 {
- "updatedAt": "2026-11-28T02:11:19+09:00",
+ "updatedAt": "2026-11-30T12:53:42+09:00",
  "items": [
+  {
+   "id": "tdnet-1298502",
+   "date": "2026-11-30",
+   "time": "12:15",
+   "code": "9941",
+   "name": "太洋物産株式会社",
+   "exch": "東",
+   "title": "会社分割による持株会社体制への移行に伴う吸収分割契約の締結に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261129587995.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "会社分割"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1298499",
+   "date": "2026-11-30",
+   "time": "12:00",
+   "code": "5592",
+   "name": "株式会社くすりの窓口",
+   "exch": "東",
+   "title": "自己株式取得に係る事項の決定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261127587603.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1298483",
+   "date": "2026-11-30",
+   "time": "10:00",
+   "code": "2901",
+   "name": "株式会社ウェルディッシュ",
+   "exch": "東",
+   "title": "2026年８月期有価証券報告書の提出期限延長に係る承認申請書提出のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261130588272.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1298478",
+   "date": "2026-11-30",
+   "time": "08:30",
+   "code": "2503",
+   "name": "キリンホールディングス株式会社",
+   "exch": "東",
+   "title": "（開示事項の経過）Jamieson Wellness Inc.の株式取得（完全子会社化）完了について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261127587934.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
   {
    "id": "tdnet-1298463",
    "date": "2026-11-27",
@@ -4427,74 +4500,6 @@
    ],
    "title": "【10月度M&A月例会 開催レポート】rakumo 清水CEOが登壇。4件のM&A実績とPEファンドとの協業シナジーを解説！",
    "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000347.000054393.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-ddf9898a4d54",
-   "date": "2026-11-23",
-   "time": "13:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "買収"
-   ],
-   "title": "【第73回 上場企業倶楽部 開催レポート】日本初の「弁護士起業家」が語る、8年越しの買収とAIエージェントの急成長を生んだ裏側を公開",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000342.000054393.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-a238371ae13b",
-   "date": "2026-11-23",
-   "time": "12:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "M&Aリーグテーブル9位のユニヴィス法律事務所、独自AIを駆使し最速2週間でレポートを納品する法務デューデリジェンス支援を提供開始",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000009.000136611.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-89391e0cff29",
-   "date": "2026-11-23",
-   "time": "12:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "【10月度M&A月例会 開催レポート】rakumo 清水CEOが登壇。4件のM&A実績とPEファンドとの協業シナジーを解説！",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000347.000054393.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-7e56775f5c49",
-   "date": "2026-11-23",
-   "time": "10:10",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "株式会社M&A総合研究所より「Best Company Award 2026」を3年連続受賞。あわせて当社コンサルタントが「Best Headhunter Award 2026」を受賞",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000201.000137297.html",
    "src": "PR TIMES",
    "isCorrection": false
   }
