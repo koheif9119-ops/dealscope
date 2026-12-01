@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-01T20:25:57+09:00",
+ "updatedAt": "2026-12-01T23:03:03+09:00",
  "items": [
+  {
+   "id": "prtimes-2230d26f1328",
+   "date": "2026-12-01",
+   "time": "22:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "犬猫生活、岐阜県高山市の「山王動物病院」を事業承継、グループ3拠点目・中部初進出",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000066.000041812.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
   {
    "id": "tdnet-1299154",
    "date": "2026-12-01",
