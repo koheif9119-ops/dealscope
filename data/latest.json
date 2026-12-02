@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-03T02:58:24+09:00",
+ "updatedAt": "2026-12-03T04:56:07+09:00",
  "items": [
+  {
+   "id": "prtimes-8828232e990c",
+   "date": "2026-12-03",
+   "time": "04:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "事業承継セミナー「承継前から始める経営改革」を開催",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000002020.000021609.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-4719ca8489f0",
+   "date": "2026-12-03",
+   "time": "04:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "【人事・教育担当者向け】2027年1月受験開始！中小企業M&Aの「実務力」と「職業倫理」を証明する新検定を解説する、「M&A売却の舞台裏と新M&A資格試験徹底活用」 セミナー を12/11に実施します",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000003305.000021078.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-8e0dc1b0e45e",
+   "date": "2026-12-03",
+   "time": "03:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A",
+    "事業承継"
+   ],
+   "title": "【美容業界特化の事業承継・M&A支援】株式会社marbb M&Aストーリーズが事業承継・M&A支援サービス「marbb M&A」を2026年11月に開始",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000189321.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
   {
    "id": "prtimes-506fdbe6a4f3",
    "date": "2026-12-03",
