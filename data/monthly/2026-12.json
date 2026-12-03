@@ -1,5 +1,39 @@
 [
  {
+  "id": "prtimes-c80622ba0035",
+  "date": "2026-12-04",
+  "time": "07:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "リブメーカーズ、11月18日付でワイズフリーを承継しグループ9社体制へ　12月1日公開の公式サイトで後継者を必要とする企業の承継相談を受付",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000195696.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-8828232e990c",
+  "date": "2026-12-04",
+  "time": "07:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "事業承継セミナー「承継前から始める経営改革」を開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000002020.000021609.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
   "id": "prtimes-f2cec6820fc6",
   "date": "2026-12-04",
   "time": "06:10",
