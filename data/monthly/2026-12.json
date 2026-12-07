@@ -1,5 +1,129 @@
 [
  {
+  "id": "prtimes-a53915acdd16",
+  "date": "2026-12-07",
+  "time": "12:41",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "事業承継の総合診断サービス「Succession Report～みらいへの承継カルテ～」の取扱開始について",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000070.000100027.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1299741",
+  "date": "2026-12-07",
+  "time": "12:40",
+  "code": "7856",
+  "name": "萩原工業株式会社",
+  "exch": "東",
+  "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592556.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "prtimes-9c74644da68b",
+  "date": "2026-12-07",
+  "time": "12:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継",
+   "資本業務提携"
+  ],
+  "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-754cff22aac0",
+  "date": "2026-12-07",
+  "time": "12:15",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "FLUX、リコーと資本業務提携契約を締結し、企業のAIトランスフォーメーション支援を強化",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000055.000039289.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1299729",
+  "date": "2026-12-07",
+  "time": "11:00",
+  "code": "7502",
+  "name": "株式会社プラザホールディングス",
+  "exch": "東",
+  "title": "株式会社ハヤテの簡易株式交換による完全子会社化に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592117.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化",
+   "株式交換"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1299728",
+  "date": "2026-12-07",
+  "time": "11:00",
+  "code": "7502",
+  "name": "株式会社プラザホールディングス",
+  "exch": "東",
+  "title": "株式会社ハヤテの株式の取得（子会社化）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592115.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "edinet-S100ZLX5",
+  "date": "2026-12-07",
+  "time": "10:07",
+  "code": "2735",
+  "name": "株式会社ワッツ",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第32期(2025/09/01－2026/08/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLX5",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
   "id": "prtimes-19a248a61500",
   "date": "2026-12-04",
   "time": "21:10",
