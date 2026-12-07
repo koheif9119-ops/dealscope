@@ -1,5 +1,297 @@
 [
  {
+  "id": "prtimes-9c74644da68b",
+  "date": "2026-12-08",
+  "time": "02:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継",
+   "資本業務提携"
+  ],
+  "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1299867",
+  "date": "2026-12-07",
+  "time": "19:30",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592832.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1299866",
+  "date": "2026-12-07",
+  "time": "18:00",
+  "code": "1950",
+  "name": "日本電設工業株式会社",
+  "exch": "東",
+  "title": "完全子会社の吸収合併（簡易合併・略式合併）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201590001.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "吸収合併"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299852",
+  "date": "2026-12-07",
+  "time": "17:00",
+  "code": "9889",
+  "name": "ＪＢＣＣホールディングス株式会社",
+  "exch": "東",
+  "title": "（開示事項の経過）自己株式取得に係る事項の決定に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592395.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299844",
+  "date": "2026-12-07",
+  "time": "16:30",
+  "code": "7273",
+  "name": "株式会社イクヨ",
+  "exch": "東",
+  "title": "（開示事項の中止）「事業譲受に関するお知らせ」の見送りに関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592584.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "事業譲受"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "edinet-S100ZMFA",
+  "date": "2026-12-07",
+  "time": "16:25",
+  "code": "6721",
+  "name": "ウインテスト株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第33期(2025/01/01－2025/12/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMFA",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1299835",
+  "date": "2026-12-07",
+  "time": "16:00",
+  "code": "7984",
+  "name": "コクヨ株式会社",
+  "exch": "東",
+  "title": "（開示事項の経過）Thien Long Group Corporationの連結子会社化 （特定子会社の異動）の確定に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592493.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化",
+   "子会社の異動"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299826",
+  "date": "2026-12-07",
+  "time": "16:00",
+  "code": "5892",
+  "name": "株式会社ｙｕｔｏｒｉ",
+  "exch": "東",
+  "title": "連結子会社（完全子会社）の吸収合併（簡易合併・略式合併）、特定子会社の異動及び特別利益（抱合せ株式消滅差益）の計上見込み（個別）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592143.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社の異動",
+   "吸収合併"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1299823",
+  "date": "2026-12-07",
+  "time": "16:00",
+  "code": "4071",
+  "name": "株式会社プラスアルファ・コンサルティング",
+  "exch": "東",
+  "title": "連結子会社からの配当金受領、連結子会社の異動（株式譲渡）及び特別利益の計上に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592218.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式譲渡",
+   "子会社の異動"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299822",
+  "date": "2026-12-07",
+  "time": "16:00",
+  "code": "3967",
+  "name": "株式会社エルテス",
+  "exch": "東",
+  "title": "当社役職員による当社株式取得に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592642.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1299767",
+  "date": "2026-12-07",
+  "time": "15:40",
+  "code": "5971",
+  "name": "株式会社共和工業所",
+  "exch": "東",
+  "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592029.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1299765",
+  "date": "2026-12-07",
+  "time": "15:40",
+  "code": "3854",
+  "name": "株式会社アイル",
+  "exch": "東",
+  "title": "2027年７月期　第１四半期決算短信〔日本基準〕（連結）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261204592151.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299781",
+  "date": "2026-12-07",
+  "time": "15:30",
+  "code": "3133",
+  "name": "株式会社海帆",
+  "exch": "東",
+  "title": "連結子会社における運営店舗の事業譲渡及び特別利益の計上見込みに関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592582.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "事業譲渡"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1299774",
+  "date": "2026-12-07",
+  "time": "15:30",
+  "code": "2502",
+  "name": "アサヒグループホールディングス株式会社",
+  "exch": "東",
+  "title": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592529.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1299762",
+  "date": "2026-12-07",
+  "time": "15:00",
+  "code": "9428",
+  "name": "株式会社クロップス",
+  "exch": "東",
+  "title": "海外連結子会社の異動を伴う株式譲渡及び特別利益の計上見込みに関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261203591143.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式譲渡",
+   "子会社の異動"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1299757",
+  "date": "2026-12-07",
+  "time": "15:00",
+  "code": "3988",
+  "name": "株式会社ＳＹＳホールディングス",
+  "exch": "東",
+  "title": "株式会社高橋技建の株式取得（子会社化）完了及び当該子会社役員人事に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261207592618.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得",
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "prtimes-a53915acdd16",
   "date": "2026-12-07",
   "time": "12:41",
