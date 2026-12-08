@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-08T18:40:57+09:00",
+ "updatedAt": "2026-12-09T06:42:36+09:00",
  "items": [
+  {
+   "id": "prtimes-9c74644da68b",
+   "date": "2026-12-09",
+   "time": "03:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継",
+    "資本業務提携"
+   ],
+   "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-842844688a20",
+   "date": "2026-12-09",
+   "time": "03:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "買収",
+    "子会社化"
+   ],
+   "title": "株式会社IBIサーチ、モンゴルの証券会社を買収",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000196063.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1300033",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "code": "581A",
+   "name": "ＧＯ株式会社",
+   "exch": "東",
+   "title": "自己株式取得に係る事項の決定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593249.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
   {
    "id": "prtimes-ebdf22e8defc",
    "date": "2026-12-08",
@@ -2688,222 +2742,6 @@
    "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000082.000034108.html",
    "src": "PR TIMES",
    "isCorrection": false
-  },
-  {
-   "id": "tdnet-1299313",
-   "date": "2026-12-02",
-   "time": "22:00",
-   "code": "3350",
-   "name": "株式会社メタプラネット",
-   "exch": "東",
-   "title": "Super League Enterprise, Inc.への戦略的ビットコイン投資の完了、子会社の異動（特定子会社の異動）及び同社の商号変更（Superplanet, Inc.）に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590976.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1299285",
-   "date": "2026-12-02",
-   "time": "16:00",
-   "code": "6165",
-   "name": "パンチ工業株式会社",
-   "exch": "東",
-   "title": "ロボットバンク株式会社との資本業務提携に関するお知らせ（ＦＡ事業の成長加速及び次世代事業基盤構築に向けた戦略投資）",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590367.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "資本業務提携"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1299278",
-   "date": "2026-12-02",
-   "time": "16:00",
-   "code": "3189",
-   "name": "株式会社ＡＮＡＰホールディングス",
-   "exch": "東",
-   "title": "当社子会社による株式会社セルテラピーテクノロジーとの資本提携協議開始に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590608.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "資本提携"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1299265",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "code": "9504",
-   "name": "中国電力株式会社",
-   "exch": "東",
-   "title": "（開示事項の経過）株式会社中電工による自己株式の公開買付けへの応募結果について",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590365.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "公開買付け"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1299263",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "code": "9236",
-   "name": "ジャパンＭ＆Ａソリューション株式会社",
-   "exch": "東",
-   "title": "株式交換契約の承認に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590684.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式交換"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1299247",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "code": "7282",
-   "name": "豊田合成株式会社",
-   "exch": "東",
-   "title": "特定子会社の異動および持分譲渡に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201589944.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1299206",
-   "date": "2026-12-02",
-   "time": "15:00",
-   "code": "1941",
-   "name": "株式会社中電工",
-   "exch": "東",
-   "title": "自己株式の公開買付けの結果及び取得終了に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201589531.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "公開買付け"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1299205",
-   "date": "2026-12-02",
-   "time": "15:00",
-   "code": "1820",
-   "name": "西松建設株式会社",
-   "exch": "東",
-   "title": "（訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)」の一部訂正について",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590776.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1299202",
-   "date": "2026-12-02",
-   "time": "14:00",
-   "code": "9823",
-   "name": "株式会社マミーマートホールディングス",
-   "exch": "東",
-   "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590592.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1299185",
-   "date": "2026-12-02",
-   "time": "12:00",
-   "code": "1326",
-   "name": "ＳＰＤＲゴール",
-   "exch": "東",
-   "title": "2026年9月期ＳＰＤＲゴールド・シェア決算短信",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590565.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "tdnet-1299179",
-   "date": "2026-12-02",
-   "time": "11:30",
-   "code": "3672",
-   "name": "株式会社オルトプラス",
-   "exch": "東",
-   "title": "（訂正）「2026年９月期決算短信〔日本基準〕（連結）」の一部訂正について",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590400.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1299169",
-   "date": "2026-12-02",
-   "time": "10:00",
-   "code": "5039",
-   "name": "株式会社キットアライブ",
-   "exch": "札",
-   "title": "立会外自己株式取得取引による自己株式の取得結果に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590415.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式取得"
-   ],
-   "isCorrection": false,
-   "market": "地方"
   }
  ]
 }

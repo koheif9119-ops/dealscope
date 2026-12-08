@@ -1,5 +1,59 @@
 [
  {
+  "id": "prtimes-9c74644da68b",
+  "date": "2026-12-09",
+  "time": "03:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継",
+   "資本業務提携"
+  ],
+  "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-842844688a20",
+  "date": "2026-12-09",
+  "time": "03:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "買収",
+   "子会社化"
+  ],
+  "title": "株式会社IBIサーチ、モンゴルの証券会社を買収",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000196063.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1300033",
+  "date": "2026-12-08",
+  "time": "18:30",
+  "code": "581A",
+  "name": "ＧＯ株式会社",
+  "exch": "東",
+  "title": "自己株式取得に係る事項の決定に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593249.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
   "id": "prtimes-ebdf22e8defc",
   "date": "2026-12-08",
   "time": "17:45",
