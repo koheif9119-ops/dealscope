@@ -1,6 +1,113 @@
 {
- "updatedAt": "2026-12-08T16:59:38+09:00",
+ "updatedAt": "2026-12-08T18:40:57+09:00",
  "items": [
+  {
+   "id": "prtimes-ebdf22e8defc",
+   "date": "2026-12-08",
+   "time": "17:45",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A",
+    "事業承継"
+   ],
+   "title": "障がい者の在宅就労支援を手がけるRESTA、初の事業承継型M&Aで千葉県柏市の就労移行支援事業を譲受",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000020.000117349.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1300015",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "code": "6989",
+   "name": "北陸電気工業株式会社",
+   "exch": "東",
+   "title": "（訂正）公開買付届出書の訂正届出書の提出に伴う「北陸電気工業株式会社の普通株式に対する公開買付けの開始に関するお知らせ」の訂正に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593338.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1300014",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "code": "6989",
+   "name": "北陸電気工業株式会社",
+   "exch": "東",
+   "title": "（訂正）「株式会社BCJ-116による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593234.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1300013",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "code": "6081",
+   "name": "アライドアーキテクツ株式会社",
+   "exch": "東",
+   "title": "AMZグループとの資本業務提携並びに第三者割当による新株式及び第25回新株予約権の発行に関する補足説明資料",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593399.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1300012",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "code": "6081",
+   "name": "アライドアーキテクツ株式会社",
+   "exch": "東",
+   "title": "資本業務提携、第三者割当による新株式及び第25回新株予約権の発行、主要株主及び主要株主である筆頭株主並びにその他の関係会社の異動に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261208593393.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZMCE",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "code": "4928",
+   "name": "株式会社ノエビアホールディングス",
+   "exch": "東",
+   "title": "有価証券報告書－第16期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMCE",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
   {
    "id": "tdnet-1300008",
    "date": "2026-12-08",
