@@ -1,5 +1,131 @@
 [
  {
+  "id": "tdnet-1300168",
+  "date": "2026-12-09",
+  "time": "17:30",
+  "code": "7804",
+  "name": "株式会社ビーアンドピー",
+  "exch": "東",
+  "title": "中期経営計画 BLUE PRINT 2029",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593756.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "chukei",
+  "tags": [
+   "中期経営計画"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1300163",
+  "date": "2026-12-09",
+  "time": "17:00",
+  "code": "4819",
+  "name": "株式会社デジタルガレージ",
+  "exch": "東",
+  "title": "持分法適用会社（株式会社カカクコム）株式に関する公開買付けの条件の変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593890.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1300161",
+  "date": "2026-12-09",
+  "time": "16:30",
+  "code": "9235",
+  "name": "売れるネット広告社グループ株式会社",
+  "exch": "東",
+  "title": "連結子会社「株式会社日本GPUサービス」におけるGPUサーバー販売事業の開始及びデジタルダイナミック株式会社との業務提携に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593842.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "release",
+  "tags": [
+   "業務提携"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1300158",
+  "date": "2026-12-09",
+  "time": "16:30",
+  "code": "7552",
+  "name": "株式会社ハピネット",
+  "exch": "東",
+  "title": "株式会社ドリームズの株式の取得（子会社化）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593831.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1300157",
+  "date": "2026-12-09",
+  "time": "16:30",
+  "code": "6993",
+  "name": "大黒屋ホールディングス株式会社",
+  "exch": "東",
+  "title": "合同会社広大による当社株式に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593818.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1300153",
+  "date": "2026-12-09",
+  "time": "16:30",
+  "code": "3121",
+  "name": "マーチャント・バンカーズ株式会社",
+  "exch": "東",
+  "title": "CHRONOS DATA TECHNOLOGY PTE. LTD.並びにFIRSTGATE.NET CORP.の株式の取得（子会社化）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593887.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1300152",
+  "date": "2026-12-09",
+  "time": "16:30",
+  "code": "2371",
+  "name": "株式会社カカクコム",
+  "exch": "東",
+  "title": "Kamgras １株式会社による株式会社カカクコム（証券コード：2371）の株券等に対する公開買付けの買付条件等の変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209593979.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
   "id": "tdnet-1300142",
   "date": "2026-12-09",
   "time": "16:00",
