@@ -1,5 +1,59 @@
 [
  {
+  "id": "prtimes-13d4bab743a5",
+  "date": "2026-12-10",
+  "time": "22:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A",
+   "買収"
+  ],
+  "title": "【11月度M&A月例会 開催レポート】ウイングアーク１ｓｔ 田中CEOが登壇。国内・海外でのM&A実践知と買収判断基準を公開！",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000358.000054393.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1300404",
+  "date": "2026-12-10",
+  "time": "22:00",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261210594875.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1300403",
+  "date": "2026-12-10",
+  "time": "22:00",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261210594874.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
   "id": "prtimes-db3690066f5f",
   "date": "2026-12-10",
   "time": "19:10",
