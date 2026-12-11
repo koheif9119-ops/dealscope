@@ -1,6 +1,41 @@
 {
- "updatedAt": "2026-12-11T20:53:37+09:00",
+ "updatedAt": "2026-12-11T22:30:45+09:00",
  "items": [
+  {
+   "id": "prtimes-8d3cdebe6c88",
+   "date": "2026-12-11",
+   "time": "22:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A",
+    "買収"
+   ],
+   "title": "イグニション・ポイント、M&Aを成功に導くAIエージェント「BDD Agent」を提供開始",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000189.000012744.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-db3690066f5f",
+   "date": "2026-12-11",
+   "time": "21:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "子会社化"
+   ],
+   "title": "株式会社クオレガ、特定技能外国人の支援・紹介を手がける神戸の株式会社Dogwood Communityを完全子会社化し、介護領域へ進出",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000056.000041733.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
   {
    "id": "tdnet-1300708",
    "date": "2026-12-11",
