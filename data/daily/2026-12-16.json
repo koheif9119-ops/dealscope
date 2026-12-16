@@ -1,5 +1,23 @@
 [
  {
+  "id": "tdnet-1301568",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（変更）「ITG－Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597891.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "tdnet-1301567",
   "date": "2026-12-16",
   "time": "19:30",

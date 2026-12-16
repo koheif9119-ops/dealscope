@@ -1,5 +1,91 @@
 [
  {
+  "id": "prtimes-de2a79651a59",
+  "date": "2026-12-17",
+  "time": "04:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "「wabi」「MAISON AMATERAS」を率いる株式会社AMATERAS、V inc.と資本業務提携を締結　次の成長ステージへ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000021.000110066.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-ddfc8b0d5a31",
+  "date": "2026-12-17",
+  "time": "04:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "クラスフォックス、業界特化型「Vertical AI SaaS」で中小M&A・金融領域のAX推進を本格化 ── KRコンサルティングとのバリューアップDX「VALDOCK」の取り組みから得た知見を公開",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000008.000075374.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-97b67f228f4f",
+  "date": "2026-12-17",
+  "time": "04:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "V inc.、AMATERAS inc.と資本業務提携を締結　日本の美意識を宿すブランドを、国内から世界の日常へ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000012.000133753.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-23681da8e937",
+  "date": "2026-12-17",
+  "time": "04:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "【新コンテンツ開始】M&A後の統合プロセスを深掘りする連載「成約のその先」を公式noteで公開",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000401.000034249.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1301568",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（変更）「ITG－Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597891.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "tdnet-1301567",
   "date": "2026-12-16",
   "time": "19:30",
