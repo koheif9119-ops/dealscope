@@ -1,6 +1,349 @@
 {
- "updatedAt": "2026-12-16T19:03:17+09:00",
+ "updatedAt": "2026-12-16T19:55:40+09:00",
  "items": [
+  {
+   "id": "tdnet-1301567",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "過年度の有価証券報告書等に係る訂正報告書の提出及び過年度の決算短信等に係る訂正に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598017.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信",
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301566",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "2027年３月期　第２四半期（中間期）決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598020.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301564",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2027年３月期　第１四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598015.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301563",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2026年３月期　決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598013.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301562",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2026年３月期　第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598012.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301561",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2026年３月期　第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598009.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301560",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2026年３月期　第１四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598008.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301559",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2025年３月期　決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598006.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301558",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2025年３月期　第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598005.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301557",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2025年３月期　第２四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598003.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301556",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2025年３月期　第１四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597995.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301555",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2024年３月期　決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597993.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301554",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2024年３月期　第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597991.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301553",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2024年３月期　第２四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597989.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301552",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2024年３月期　第１四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597986.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301551",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2023年３月期　決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597985.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301550",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2023年３月期　第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597984.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301549",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2023年３月期　第２四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597981.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301548",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "code": "6659",
+   "name": "株式会社メディアリンクス",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2023年３月期　第１四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597976.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "スタンダード"
+  },
   {
    "id": "tdnet-1301545",
    "date": "2026-12-16",
@@ -266,6 +609,23 @@
    ],
    "isCorrection": false,
    "market": "スタンダード"
+  },
+  {
+   "id": "prtimes-ed6753a646f8",
+   "date": "2026-12-16",
+   "time": "16:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "子会社化"
+   ],
+   "title": "ミラティブ、ショート動画マーケティングを手がけるOne Acreを完全子会社化",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000224.000033025.html",
+   "src": "PR TIMES",
+   "isCorrection": false
   },
   {
    "id": "edinet-S100ZOCQ",
