@@ -1,5 +1,75 @@
 [
  {
+  "id": "edinet-S100ZOOR",
+  "date": "2026-12-17",
+  "time": "13:25",
+  "code": "6965",
+  "name": "浜松ホトニクス株式会社",
+  "exch": "東",
+  "title": "有価証券報告書－第79期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOOR",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZOL0",
+  "date": "2026-12-17",
+  "time": "13:01",
+  "code": "4754",
+  "name": "株式会社トスネット",
+  "exch": "東",
+  "title": "有価証券報告書－第50期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOL0",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1301610",
+  "date": "2026-12-17",
+  "time": "13:00",
+  "code": "376A",
+  "name": "米債７－１０ヘ有７５",
+  "exch": "東",
+  "title": "NEXT FUNDS ブルームバーグ米国国債（7-10年）インデックス（75％為替ヘッジあり）連動型上場投信 決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598152.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1301602",
+  "date": "2026-12-17",
+  "time": "12:00",
+  "code": "7527",
+  "name": "株式会社システムソフト",
+  "exch": "東",
+  "title": "（訂正・数値データ訂正）「2026年9月期 決算短信[日本基準]（連結）」の一部訂正について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598203.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
   "id": "prtimes-0a0a5a1181d0",
   "date": "2026-12-17",
   "time": "11:40",
