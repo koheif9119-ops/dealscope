@@ -1,6 +1,127 @@
 {
- "updatedAt": "2026-12-17T05:08:15+09:00",
+ "updatedAt": "2026-12-17T11:57:48+09:00",
  "items": [
+  {
+   "id": "prtimes-0a0a5a1181d0",
+   "date": "2026-12-17",
+   "time": "11:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "2026年の日本M&A市場、取引件数は過去最高水準へ｜フーリハン・ローキーが市場動向を総括",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000016.000142899.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZOLA",
+   "date": "2026-12-17",
+   "time": "10:40",
+   "code": "7792",
+   "name": "株式会社コラントッテ",
+   "exch": "東",
+   "title": "有価証券報告書－第29期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOLA",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZOAA",
+   "date": "2026-12-17",
+   "time": "10:35",
+   "code": "7800",
+   "name": "株式会社アミファ",
+   "exch": "東",
+   "title": "有価証券報告書－第56期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOAA",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "edinet-S100ZMLR",
+   "date": "2026-12-17",
+   "time": "10:00",
+   "code": "8151",
+   "name": "株式会社東陽テクニカ",
+   "exch": "東",
+   "title": "有価証券報告書－第74期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMLR",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZOFE",
+   "date": "2026-12-17",
+   "time": "09:35",
+   "code": "2917",
+   "name": "株式会社大森屋",
+   "exch": "東",
+   "title": "有価証券報告書－第73期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOFE",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1301572",
+   "date": "2026-12-17",
+   "time": "08:00",
+   "code": "680A",
+   "name": "パイフォトニクス",
+   "exch": "名",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598026.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "tdnet-1301570",
+   "date": "2026-12-17",
+   "time": "08:00",
+   "code": "677A",
+   "name": "Ｇ－ＦＯＬＩＯ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261215597363.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
   {
    "id": "prtimes-de2a79651a59",
    "date": "2026-12-17",
