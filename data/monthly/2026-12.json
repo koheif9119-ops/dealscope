@@ -1,5 +1,74 @@
 [
  {
+  "id": "prtimes-cb268f968492",
+  "date": "2026-12-18",
+  "time": "02:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "aptaiz、M&A支援の独自手法「aptaiz M&A Growth Method」を確立 ― カカクコムグループのLiPLUSホールディングスへの導入を完了し、連続M&Aの社内評価体制を構築",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000001.000196396.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-2a3043b187ab",
+  "date": "2026-12-18",
+  "time": "00:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "後世に残したい店の情報求む！オープンネーム事業承継relay（リレイ） × 熊本県水俣市・芦北町・津奈木町の3商工団体が連携し「のれん引継ぎプロジェクト」を開始。",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000537.000053134.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-141f7b22c1c4",
+  "date": "2026-12-18",
+  "time": "00:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "中小革新基盤と難削材加工を得意とするジャスティードとの資本業務提携のお知らせ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000013.000105959.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1301754",
+  "date": "2026-12-17",
+  "time": "20:45",
+  "code": "4395",
+  "name": "株式会社アクリート",
+  "exch": "東",
+  "title": "DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598848.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "資本業務提携"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
   "id": "tdnet-1301747",
   "date": "2026-12-17",
   "time": "17:00",

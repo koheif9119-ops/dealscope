@@ -1,5 +1,23 @@
 [
  {
+  "id": "tdnet-1301754",
+  "date": "2026-12-17",
+  "time": "20:45",
+  "code": "4395",
+  "name": "株式会社アクリート",
+  "exch": "東",
+  "title": "DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598848.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "資本業務提携"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
   "id": "tdnet-1301747",
   "date": "2026-12-17",
   "time": "17:00",
