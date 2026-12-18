@@ -1,5 +1,78 @@
 [
  {
+  "id": "tdnet-1301852",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "code": "9244",
+  "name": "株式会社デジタリフト",
+  "exch": "東",
+  "title": "事業計画及び成長可能性に関する事項",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261209594157.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "chukei",
+  "tags": [
+   "成長可能性に関する事項"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1301851",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "code": "8031",
+  "name": "三井物産株式会社",
+  "exch": "東",
+  "title": "「自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定」の一部変更並びに新たな自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598746.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1301850",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "code": "6723",
+  "name": "ルネサスエレクトロニクス株式会社",
+  "exch": "東",
+  "title": "Aras社の株式取得（子会社化）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598853.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "株式取得",
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1301841",
+  "date": "2026-12-18",
+  "time": "11:30",
+  "code": "6905",
+  "name": "コーセル株式会社",
+  "exch": "東",
+  "title": "2027年５月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598100.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
   "id": "edinet-S100ZOWA",
   "date": "2026-12-18",
   "time": "10:44",
