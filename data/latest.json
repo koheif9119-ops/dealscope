@@ -1,6 +1,237 @@
 {
- "updatedAt": "2026-12-18T02:16:48+09:00",
+ "updatedAt": "2026-12-18T10:54:52+09:00",
  "items": [
+  {
+   "id": "edinet-S100ZOWA",
+   "date": "2026-12-18",
+   "time": "10:44",
+   "code": "3723",
+   "name": "日本ファルコム株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第25期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOWA",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "prtimes-90fd67e5c2dd",
+   "date": "2026-12-18",
+   "time": "10:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A",
+    "事業承継"
+   ],
+   "title": "ROLEUP、ニッキン主催「事業承継・M&A・事業再生フォーラム 2027」で講演　代表・渡邉らが「企業価値向上を起点とした事業再生」をテーマに登壇",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000072.000117636.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1301779",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "2839",
+   "name": "ＭＸ米債７－１０ヘ有",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ米国国債７－１０年上場投信（為替ヘッジあり） 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599021.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301778",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "2838",
+   "name": "ＭＸ米債７－１０ヘ無",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ米国国債７－１０年上場投信（為替ヘッジなし） 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599018.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301777",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "2560",
+   "name": "ＭＸＳカーボン日本株",
+   "exch": "東",
+   "title": "ＭＡＸＩＳカーボン・エフィシェント日本株上場投信 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599015.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301776",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "2517",
+   "name": "ＭＸＳＪリートコア",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ Ｊリート・コア上場投信 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599010.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301775",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "183A",
+   "name": "ＭＸ米債２０超ヘ有",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ米国国債２０年超上場投信（為替ヘッジあり） 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599004.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301774",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "182A",
+   "name": "ＭＸ米債２０超ヘ無",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ米国国債２０年超上場投信（為替ヘッジなし） 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218598936.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301773",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "code": "181A",
+   "name": "ＭＸ米債１－３ヘ無",
+   "exch": "東",
+   "title": "ＭＡＸＩＳ米国国債１－３年上場投信（為替ヘッジなし） 決算短信（2026年11月期）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218598932.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "edinet-S100ZOCC",
+   "date": "2026-12-18",
+   "time": "09:50",
+   "code": "3556",
+   "name": "リネットジャパングループ株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第27期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOCC",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZOPE",
+   "date": "2026-12-18",
+   "time": "09:01",
+   "code": "9699",
+   "name": "ニシオホールディングス株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第68期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOPE",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1301763",
+   "date": "2026-12-18",
+   "time": "08:00",
+   "code": "710A",
+   "name": "Ｇ－グロースヴァース",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598827.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1301759",
+   "date": "2026-12-18",
+   "time": "08:00",
+   "code": "688A",
+   "name": "Ｇ－コネクティ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598258.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
   {
    "id": "prtimes-cb268f968492",
    "date": "2026-12-18",
