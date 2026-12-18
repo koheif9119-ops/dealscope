@@ -1,5 +1,109 @@
 [
  {
+  "id": "prtimes-e5a40b45873f",
+  "date": "2026-12-19",
+  "time": "01:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "子会社化"
+  ],
+  "title": "ハーモニープラス株式会社の全株式取得（完全子会社化）に関するお知らせ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000032.000015407.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-de2a79651a59",
+  "date": "2026-12-19",
+  "time": "01:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "「wabi」「MAISON AMATERAS」を率いる株式会社AMATERAS、V inc.と資本業務提携を締結　次の成長ステージへ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000021.000110066.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-ddfc8b0d5a31",
+  "date": "2026-12-19",
+  "time": "01:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "クラスフォックス、業界特化型「Vertical AI SaaS」で中小M&A・金融領域のAX推進を本格化 ── KRコンサルティングとのバリューアップDX「VALDOCK」の取り組みから得た知見を公開",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000008.000075374.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-97b67f228f4f",
+  "date": "2026-12-19",
+  "time": "01:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "V inc.、AMATERAS inc.と資本業務提携を締結　日本の美意識を宿すブランドを、国内から世界の日常へ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000012.000133753.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1302121",
+  "date": "2026-12-18",
+  "time": "19:15",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599669.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1302120",
+  "date": "2026-12-18",
+  "time": "19:15",
+  "code": "2612",
+  "name": "かどや製油株式会社",
+  "exch": "東",
+  "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599472.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "prtimes-de2a79651a59",
   "date": "2026-12-18",
   "time": "19:10",
