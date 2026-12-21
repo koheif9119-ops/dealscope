@@ -1,5 +1,22 @@
 [
  {
+  "id": "edinet-S100ZP6G",
+  "date": "2026-12-21",
+  "time": "12:37",
+  "code": "423A",
+  "name": "株式会社ライオン事務器",
+  "exch": "東",
+  "title": "有価証券報告書－第126期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP6G",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "edinet-S100ZPC2",
   "date": "2026-12-21",
   "time": "10:35",
