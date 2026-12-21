@@ -1,0 +1,53 @@
+[
+ {
+  "id": "prtimes-a26eda295170",
+  "date": "2026-12-22",
+  "time": "05:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "PMI"
+  ],
+  "title": "【無料Webセミナー開催】「経理PMI」実務の勘所",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000392.000034249.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-36ed6c2b484f",
+  "date": "2026-12-22",
+  "time": "04:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "株式会社M&A総合研究所、京都オフィス開設のお知らせ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000267.000039539.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-3ee0dfbb1bc0",
+  "date": "2026-12-22",
+  "time": "01:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "【開催レポート】バルコス（名証NXT7790）山本社長が語る、TPMから名証への2段階上場とM&Aの成長戦略",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000361.000054393.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ }
+]
