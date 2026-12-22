@@ -1,6 +1,413 @@
 {
- "updatedAt": "2026-12-22T05:24:09+09:00",
+ "updatedAt": "2026-12-22T12:39:23+09:00",
  "items": [
+  {
+   "id": "tdnet-1302360",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "code": "8957",
+   "name": "Ｒ－東急ＲＥ",
+   "exch": "東",
+   "title": "東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500724.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302353",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "code": "3282",
+   "name": "Ｒ－コンフォリア",
+   "exch": "東",
+   "title": "コンフォリア・レジデンシャル投資法人投資口に対する公開買付けの開始に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500668.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302356",
+   "date": "2026-12-22",
+   "time": "11:30",
+   "code": "6294",
+   "name": "オカダアイヨン株式会社",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2027年３月期　第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261221500172.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZPR0",
+   "date": "2026-12-22",
+   "time": "11:15",
+   "code": "9554",
+   "name": "株式会社ＡＶｉＣ",
+   "exch": "東",
+   "title": "有価証券報告書－第14期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPR0",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZPRE",
+   "date": "2026-12-22",
+   "time": "10:59",
+   "code": "231A",
+   "name": "Ｃｒｏｓｓ　Ｅホールディングス株式会社",
+   "exch": "—",
+   "title": "有価証券報告書－第4期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPRE",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "edinet-S100ZPPN",
+   "date": "2026-12-22",
+   "time": "10:40",
+   "code": "5137",
+   "name": "株式会社スマートドライブ",
+   "exch": "東",
+   "title": "有価証券報告書－第13期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPPN",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZPLP",
+   "date": "2026-12-22",
+   "time": "10:24",
+   "code": "6554",
+   "name": "株式会社エスユーエス",
+   "exch": "東",
+   "title": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPLP",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1302348",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "538A",
+   "name": "ＮＺＡＭ　米債７１０",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年３月18日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500537.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302347",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "535A",
+   "name": "ＮＺＡＭ　ＤＡＸ",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年３月18日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500527.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302346",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "531A",
+   "name": "ＮＺＡＭ　日経高５０",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年３月18日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500531.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302344",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "2092",
+   "name": "ＮＺＡＭ　仏７１０Ｈ",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年５月16日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500525.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302343",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "2091",
+   "name": "ＮＺＡＭ　独７１０Ｈ",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年５月16日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500520.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302342",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "2090",
+   "name": "ＮＺＡＭ　米７１０Ｈ",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2026年５月16日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500517.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302341",
+   "date": "2026-12-22",
+   "time": "10:20",
+   "code": "2089",
+   "name": "ＮＺＡＭ　ＤＡＸＨ",
+   "exch": "東",
+   "title": "2026年11月期　決算短信（2025年11月16日～2026年11月15日）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500515.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "edinet-S100ZPJ9",
+   "date": "2026-12-22",
+   "time": "10:13",
+   "code": "7376",
+   "name": "ＢＣＣ株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第13期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPJ9",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1302332",
+   "date": "2026-12-22",
+   "time": "10:00",
+   "code": "2929",
+   "name": "株式会社ファーマフーズ",
+   "exch": "東",
+   "title": "自己株式立会外買付取引（ToSTNet-3）による自己株式の取得結果及び自己株式取得終了に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261221500394.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZPMZ",
+   "date": "2026-12-22",
+   "time": "10:00",
+   "code": "7072",
+   "name": "株式会社インティメート・マージャー",
+   "exch": "東",
+   "title": "有価証券報告書－第14期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPMZ",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZPK7",
+   "date": "2026-12-22",
+   "time": "09:49",
+   "code": "7643",
+   "name": "株式会社ダイイチ",
+   "exch": "東",
+   "title": "有価証券報告書－第72期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPK7",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "edinet-S100ZPJ8",
+   "date": "2026-12-22",
+   "time": "09:31",
+   "code": "220A",
+   "name": "株式会社Ｆａｂｅｒ　Ｃｏｍｐａｎｙ",
+   "exch": "東",
+   "title": "有価証券報告書－第21期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPJ8",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1302327",
+   "date": "2026-12-22",
+   "time": "09:25",
+   "code": "3905",
+   "name": "データセクション株式会社",
+   "exch": "東",
+   "title": "会社分割（簡易吸収分割）による国内Follow UP事業のフォローアップジャパン株式会社への承継に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500469.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "会社分割"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1302325",
+   "date": "2026-12-22",
+   "time": "09:00",
+   "code": "6497",
+   "name": "株式会社ハマイ",
+   "exch": "東",
+   "title": "長期ビジョン2035及び中期経営計画（2027-2029）策定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261215596793.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画",
+    "長期ビジョン"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1302324",
+   "date": "2026-12-22",
+   "time": "09:00",
+   "code": "6497",
+   "name": "株式会社ハマイ",
+   "exch": "東",
+   "title": "子会社の異動を伴う株式の取得に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261211595499.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1302306",
+   "date": "2026-12-22",
+   "time": "08:30",
+   "code": "7740",
+   "name": "株式会社タムロン",
+   "exch": "東",
+   "title": "（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500421.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
   {
    "id": "prtimes-a26eda295170",
    "date": "2026-12-22",
