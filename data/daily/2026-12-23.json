@@ -1,0 +1,158 @@
+[
+ {
+  "id": "tdnet-1302565",
+  "date": "2026-12-23",
+  "time": "11:30",
+  "code": "6745",
+  "name": "ホーチキ株式会社",
+  "exch": "東",
+  "title": "NSC Sicherheitstechnik GmbH（ドイツ）の持分取得（子会社化）に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261221500004.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "子会社化"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZQ4W",
+  "date": "2026-12-23",
+  "time": "11:21",
+  "code": "5533",
+  "name": "株式会社エリッツホールディングス",
+  "exch": "東",
+  "title": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ4W",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1302557",
+  "date": "2026-12-23",
+  "time": "10:30",
+  "code": "9366",
+  "name": "株式会社サンリツ",
+  "exch": "東",
+  "title": "（訂正）「株式会社上組による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部訂正について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501258.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": true,
+  "market": "スタンダード"
+ },
+ {
+  "id": "prtimes-206e838f2b5d",
+  "date": "2026-12-23",
+  "time": "10:00",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "株式会社NINAITE、株式会社SQUEEZEと資本業務提携契約を締結 ― 宿泊分野の特定技能外国人材の来日前の育成から受入れ後の支援、自社支援体制の構築まで一気通貫で担う",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000029.000053036.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "edinet-S100ZQ21",
+  "date": "2026-12-23",
+  "time": "10:00",
+  "code": "1438",
+  "name": "株式会社岐阜造園",
+  "exch": "東",
+  "title": "有価証券報告書－第61期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ21",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "edinet-S100ZQ2I",
+  "date": "2026-12-23",
+  "time": "09:19",
+  "code": "9376",
+  "name": "株式会社ユーラシア旅行社",
+  "exch": "東",
+  "title": "有価証券報告書－第41期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ2I",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "edinet-S100ZPTU",
+  "date": "2026-12-23",
+  "time": "09:15",
+  "code": "5843",
+  "name": "ニッポンインシュア株式会社",
+  "exch": "東",
+  "title": "有価証券報告書－第26期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPTU",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "edinet-S100ZQ0V",
+  "date": "2026-12-23",
+  "time": "09:09",
+  "code": "5444",
+  "name": "大和工業株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第107期(2025/04/01－2026/03/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ0V",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1302549",
+  "date": "2026-12-23",
+  "time": "09:00",
+  "code": "5444",
+  "name": "大和工業株式会社",
+  "exch": "東",
+  "title": "(訂正・数値データ訂正)「2026年３月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222501092.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ }
+]
