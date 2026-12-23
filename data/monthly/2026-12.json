@@ -1,5 +1,40 @@
 [
  {
+  "id": "edinet-S100ZQ7A",
+  "date": "2026-12-23",
+  "time": "13:29",
+  "code": "9330",
+  "name": "株式会社揚羽",
+  "exch": "東",
+  "title": "有価証券報告書－第26期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ7A",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "tdnet-1302574",
+  "date": "2026-12-23",
+  "time": "13:00",
+  "code": "3083",
+  "name": "スターシーズ株式会社",
+  "exch": "東",
+  "title": "株式会社Good Work JapanホールディングスとのAI学習用データの作成から計算基盤の提供までを担うAIデータセンターの共同開発に関する業務提携に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501333.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "release",
+  "tags": [
+   "業務提携"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
   "id": "tdnet-1302565",
   "date": "2026-12-23",
   "time": "11:30",
@@ -33,6 +68,40 @@
   ],
   "isCorrection": false,
   "market": "スタンダード"
+ },
+ {
+  "id": "prtimes-d56cd9df6456",
+  "date": "2026-12-23",
+  "time": "11:15",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "子会社化"
+  ],
+  "title": "Genki GDC、揚げサンド専門店「Age.3」運営会社を子会社化、新たな食の領域で、グローバル展開を加速",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000033.000160366.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-a26c8c28dfc5",
+  "date": "2026-12-23",
+  "time": "11:00",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "持続的な成長に向けたインオーガニック成長施策の強化について",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000052.000108577.html",
+  "src": "PR TIMES",
+  "isCorrection": false
  },
  {
   "id": "tdnet-1302557",
