@@ -1,6 +1,148 @@
 {
- "updatedAt": "2026-12-24T11:59:40+09:00",
+ "updatedAt": "2026-12-24T13:45:45+09:00",
  "items": [
+  {
+   "id": "prtimes-3ee0d1ce602f",
+   "date": "2026-12-24",
+   "time": "13:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "震災からの復興を事業承継で支える。オープンネーム事業承継relay（リレイ）、八代商工会議所・八代市など34機関と包括連携協定を締結",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000538.000053134.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-087c5e15a3aa",
+   "date": "2026-12-24",
+   "time": "13:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "AI検索でのブランド認知を可視化し、広告配信へ。米国発「Evertune」、ゲシェル・大日本印刷が日本市場で展開",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000024.000107312.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZPWC",
+   "date": "2026-12-24",
+   "time": "13:24",
+   "code": "3495",
+   "name": "香陵住販株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第45期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPWC",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1302831",
+   "date": "2026-12-24",
+   "time": "13:00",
+   "code": "3823",
+   "name": "ＴＨＥ　ＷＨＹ　ＨＯＷ　ＤＯ　ＣＯＭＰＡＮＹ株式会社",
+   "exch": "東",
+   "title": "株式会社Hanabeeの株式取得（子会社化）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501629.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "prtimes-1d25677cd3d7",
+   "date": "2026-12-24",
+   "time": "12:41",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "EC・小売の当事者がつくる、コマース専門のM&Aの場」CommerceX M&A、小売・EC・Webマーケ領域に特化したM&Aメディアプラットフォーム「CXMA」の提供を開始",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000195603.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-de674a352f1b",
+   "date": "2026-12-24",
+   "time": "12:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "ライトライト、バトンズと事業承継の「引継ぎ先探し」で業務提携を開始",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000534.000053134.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1302819",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "code": "3070",
+   "name": "株式会社ジェリービーンズグループ",
+   "exch": "東",
+   "title": "（開示事項の経過）当社連結子会社による株式会社三紅の株式取得（子会社化）に関するお知らせ 補足説明資料",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502282.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1302818",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "code": "3070",
+   "name": "株式会社ジェリービーンズグループ",
+   "exch": "東",
+   "title": "（開示事項の経過）当社連結子会社による株式会社三紅の株式取得（子会社化）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502254.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
   {
    "id": "edinet-S100ZQGS",
    "date": "2026-12-24",
