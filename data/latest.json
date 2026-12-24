@@ -1,6 +1,230 @@
 {
- "updatedAt": "2026-12-23T20:58:26+09:00",
+ "updatedAt": "2026-12-24T11:59:40+09:00",
  "items": [
+  {
+   "id": "edinet-S100ZQGS",
+   "date": "2026-12-24",
+   "time": "11:51",
+   "code": "9342",
+   "name": "株式会社スマサポ",
+   "exch": "東",
+   "title": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQGS",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "prtimes-e902b2632195",
+   "date": "2026-12-24",
+   "time": "11:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "創業60周年の塗料ディーラー 三興塗料（東京）、沖縄・那覇で70年以上続く塗料販売店「丸喜ペイント」を事業承継",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000003.000147804.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-a9d0ded5c6dd",
+   "date": "2026-12-24",
+   "time": "11:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "日経メディカルとアイリス「Evidence Finder」が連携 ― 両社が資本業務提携を開始",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000115.000035813.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZQBX",
+   "date": "2026-12-24",
+   "time": "11:30",
+   "code": "3674",
+   "name": "株式会社オークファン",
+   "exch": "東",
+   "title": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQBX",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZQAQ",
+   "date": "2026-12-24",
+   "time": "11:26",
+   "code": "6703",
+   "name": "沖電気工業株式会社",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第102期(2025/04/01－2026/03/31)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQAQ",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1302814",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "code": "9334",
+   "name": "アイビスＨＤ",
+   "exch": "名",
+   "title": "(数値データ追加)「2026年10月期決算短信〔日本基準〕(連結)」における数値データ(XBRL)について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501945.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "tdnet-1302811",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "code": "382A",
+   "name": "ｉＦ米国債３５Ｈ有",
+   "exch": "東",
+   "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502348.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1302810",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "code": "381A",
+   "name": "ｉＦ米国債３５Ｈ無",
+   "exch": "東",
+   "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502338.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "prtimes-96d61ac4b8c5",
+   "date": "2026-12-24",
+   "time": "10:41",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "経営統合"
+   ],
+   "title": "GO TODAY SHAiRE SALON、原宿・表参道発のサロンブランド「Null」を運営する株式会社Nullと経営統合　Null代表取締役・松岡諒氏がGO TODAY社の取締役に就任",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000084.000036994.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-db052bec8bf6",
+   "date": "2026-12-24",
+   "time": "10:30",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "sizebook、スペクトラムと資本業務提携。同社がアフィリエイト広告で培った知見を活かし、ディスプレイ広告の成果改善をさらに強化。",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000032.000084542.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZQ6W",
+   "date": "2026-12-24",
+   "time": "10:29",
+   "code": "4188",
+   "name": "三菱ケミカルグループ株式会社",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第21期(2025/04/01－2026/03/31)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ6W",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZQ72",
+   "date": "2026-12-24",
+   "time": "10:08",
+   "code": "4188",
+   "name": "三菱ケミカルグループ株式会社",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第20期(2024/04/01－2025/03/31)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ72",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZQEZ",
+   "date": "2026-12-24",
+   "time": "09:52",
+   "code": "4765",
+   "name": "ＳＢＩグローバルアセットマネジメント株式会社",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第29期(2025/04/01－2026/03/31)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQEZ",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
   {
    "id": "tdnet-1302789",
    "date": "2026-12-23",
@@ -5597,1129 +5821,6 @@
    ],
    "title": "中小革新基盤と難削材加工を得意とするジャスティードとの資本業務提携のお知らせ",
    "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000013.000105959.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "tdnet-1301754",
-   "date": "2026-12-17",
-   "time": "20:45",
-   "code": "4395",
-   "name": "株式会社アクリート",
-   "exch": "東",
-   "title": "DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598848.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "資本業務提携"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301747",
-   "date": "2026-12-17",
-   "time": "17:00",
-   "code": "8111",
-   "name": "株式会社ゴールドウイン",
-   "exch": "東",
-   "title": "通期業績予想の修正及び中期経営計画（数値目標）の取り下げに関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598685.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "chukei",
-   "tags": [
-    "中期経営計画"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOKN",
-   "date": "2026-12-17",
-   "time": "16:47",
-   "code": "1771",
-   "name": "日本乾溜工業株式会社",
-   "exch": "—",
-   "title": "有価証券報告書－第89期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOKN",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "edinet-S100ZONN",
-   "date": "2026-12-17",
-   "time": "16:40",
-   "code": "7361",
-   "name": "株式会社ヒューマンクリエイションホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第10期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZONN",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "edinet-S100ZOGS",
-   "date": "2026-12-17",
-   "time": "16:31",
-   "code": "9476",
-   "name": "株式会社中央経済社ホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第89期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOGS",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301724",
-   "date": "2026-12-17",
-   "time": "16:30",
-   "code": "2122",
-   "name": "株式会社インタースペース",
-   "exch": "東",
-   "title": "（訂正・数値データ訂正）「2026年９月期  決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598534.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301723",
-   "date": "2026-12-17",
-   "time": "16:30",
-   "code": "2122",
-   "name": "株式会社インタースペース",
-   "exch": "東",
-   "title": "（訂正）「2025年９月期  決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598527.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOTG",
-   "date": "2026-12-17",
-   "time": "16:23",
-   "code": "2304",
-   "name": "株式会社ＣＳＳホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第42期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOTG",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZO85",
-   "date": "2026-12-17",
-   "time": "16:17",
-   "code": "9679",
-   "name": "ホウライ株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第143期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZO85",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301690",
-   "date": "2026-12-17",
-   "time": "16:10",
-   "code": "194A",
-   "name": "株式会社ＷＯＬＶＥＳ　ＨＡＮＤ",
-   "exch": "東",
-   "title": "株式会社メトラン及び株式会社セントラルメディエンスサプライの 株式取得（完全子会社化）並びに特定子会社の異動に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598599.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式取得",
-    "子会社化",
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "edinet-S100ZOIE",
-   "date": "2026-12-17",
-   "time": "16:05",
-   "code": "7527",
-   "name": "株式会社システムソフト",
-   "exch": "東",
-   "title": "有価証券報告書－第45期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOIE",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOOI",
-   "date": "2026-12-17",
-   "time": "16:03",
-   "code": "7071",
-   "name": "株式会社アンビスホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第10期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOOI",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOI2",
-   "date": "2026-12-17",
-   "time": "16:02",
-   "code": "4124",
-   "name": "大阪油化工業株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第65期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOI2",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301717",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "9556",
-   "name": "ＩＮＴＬＯＯＰ株式会社",
-   "exch": "東",
-   "title": "連結子会社間の吸収合併に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598629.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "吸収合併"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301715",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "7069",
-   "name": "株式会社サイバー・バズ",
-   "exch": "東",
-   "title": "TieUps株式会社との資本業務提携に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598575.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "資本業務提携"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301706",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "5246",
-   "name": "株式会社ＥＬＥＭＥＮＴＳ",
-   "exch": "東",
-   "title": "完全子会社間の合併及び特定子会社の異動に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597793.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301703",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "4061",
-   "name": "デンカ株式会社",
-   "exch": "東",
-   "title": "（開示事項の経過）スチレン関連事業に関する新会社設立及び会社分割（簡易吸収分割）による 分社化に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261211595457.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "会社分割"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1301697",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "3189",
-   "name": "株式会社ＡＮＡＰホールディングス",
-   "exch": "東",
-   "title": "2027年８月期第1四半期決算短信の開示が四半期末後45日を超えることに関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598442.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOP5",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "code": "2410",
-   "name": "株式会社キャリアデザインセンター",
-   "exch": "東",
-   "title": "有価証券報告書－第35期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOP5",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOI8",
-   "date": "2026-12-17",
-   "time": "15:51",
-   "code": "9446",
-   "name": "株式会社サカイホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第36期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOI8",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOJY",
-   "date": "2026-12-17",
-   "time": "15:46",
-   "code": "625A",
-   "name": "株式会社Ｓｋｙｆａｌｌ",
-   "exch": "—",
-   "title": "有価証券報告書－第9期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJY",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "edinet-S100ZOSN",
-   "date": "2026-12-17",
-   "time": "15:40",
-   "code": "9553",
-   "name": "株式会社マイクロアド",
-   "exch": "東",
-   "title": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOSN",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "edinet-S100ZOFZ",
-   "date": "2026-12-17",
-   "time": "15:36",
-   "code": "2122",
-   "name": "株式会社インタースペース",
-   "exch": "東",
-   "title": "有価証券報告書－第27期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOFZ",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOG3",
-   "date": "2026-12-17",
-   "time": "15:32",
-   "code": "3769",
-   "name": "ＧＭＯペイメントゲートウェイ株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第33期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOG3",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOQU",
-   "date": "2026-12-17",
-   "time": "15:31",
-   "code": "4059",
-   "name": "株式会社まぐまぐ",
-   "exch": "東",
-   "title": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOQU",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOK1",
-   "date": "2026-12-17",
-   "time": "15:31",
-   "code": "3496",
-   "name": "株式会社アズーム",
-   "exch": "東",
-   "title": "有価証券報告書－第17期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOK1",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1301686",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "9204",
-   "name": "スカイマーク株式会社",
-   "exch": "東",
-   "title": "「2026年度～2030年度 新中期経営計画」の策定に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261215597191.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "chukei",
-   "tags": [
-    "中期経営計画"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301683",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "8972",
-   "name": "Ｒ－ＫＤＸ不動産",
-   "exch": "東",
-   "title": "2026年10月期　決算短信（REIT）",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261214596079.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "tdnet-1301673",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "7133",
-   "name": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
-   "exch": "東",
-   "title": "自己株式の公開買付けの結果及び取得終了並びに主要株主の異動に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597928.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "公開買付け"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301672",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "7063",
-   "name": "株式会社Ｂｉｒｄｍａｎ",
-   "exch": "東",
-   "title": "（開示事項の経過）系統用蓄電池設備の一次調整力市場への参入及び本格稼働開始に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598569.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "release",
-   "tags": [
-    "参入"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301669",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "6543",
-   "name": "株式会社日宣",
-   "exch": "東",
-   "title": "株式会社ディーブリッジの株式取得（子会社化）に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598167.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式取得",
-    "子会社化"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301667",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "6113",
-   "name": "株式会社アマダ",
-   "exch": "東",
-   "title": "連結子会社の吸収合併（簡易・略式合併） に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598540.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "吸収合併"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1301666",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "6040",
-   "name": "日本スキー場開発株式会社",
-   "exch": "東",
-   "title": "株式会社エヴァーグリーン・アウトドアーセンターの株式取得 （持分法適用関連会社化）に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598365.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式取得"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301663",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "5587",
-   "name": "株式会社インバウンドプラットフォーム",
-   "exch": "東",
-   "title": "中期経営計画 ～「便利だった」の先に、「また来たい」を～（事業計画及び成長可能性に関する事項）",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598560.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "chukei",
-   "tags": [
-    "中期経営計画",
-    "成長可能性に関する事項"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301662",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "5331",
-   "name": "ノリタケ株式会社",
-   "exch": "東",
-   "title": "自己株式取得に係る事項の決定に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598102.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式取得"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1301661",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "5331",
-   "name": "ノリタケ株式会社",
-   "exch": "東",
-   "title": "当社子会社との会社分割（簡易吸収分割）及び当該子会社株式の譲渡（子会社の異動）に関する基本合意書締結のお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598149.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "子会社の異動",
-    "会社分割"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "tdnet-1301651",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "4418",
-   "name": "株式会社ＪＤＳＣ",
-   "exch": "東",
-   "title": "子会社への増資および特定子会社の異動に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598406.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301646",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "4165",
-   "name": "株式会社プレイド",
-   "exch": "東",
-   "title": "完全子会社である株式会社エモーションテックの吸収合併（簡易合併・略式合併）に向けた基本方針の取下げに関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598330.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "吸収合併"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "tdnet-1301642",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "3690",
-   "name": "株式会社イルグルム",
-   "exch": "東",
-   "title": "（開示事項の経過）株式譲渡に伴う連結子会社及び特定子会社の異動の完了に関するお知らせ",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598089.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "ma",
-   "tags": [
-    "株式譲渡",
-    "子会社の異動"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301640",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "3451",
-   "name": "Ｒ－トーセイ・リート",
-   "exch": "東",
-   "title": "2026年10月期 決算短信（ＲＥＩＴ）",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598271.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "tdnet-1301635",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "2678",
-   "name": "アスクル株式会社",
-   "exch": "東",
-   "title": "2027年5月期第2四半期（中間期）決算短信〔日本基準〕(連結)",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598492.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOBQ",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "code": "9552",
-   "name": "株式会社Ｍ＆Ａ総研ホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第8期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOBQ",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOAI",
-   "date": "2026-12-17",
-   "time": "15:19",
-   "code": "4769",
-   "name": "株式会社ＩＣ",
-   "exch": "東",
-   "title": "有価証券報告書－第49期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOAI",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOFB",
-   "date": "2026-12-17",
-   "time": "15:16",
-   "code": "2122",
-   "name": "株式会社インタースペース",
-   "exch": "東",
-   "title": "訂正有価証券報告書－第26期(2024/10/01－2025/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOFB",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOIL",
-   "date": "2026-12-17",
-   "time": "14:38",
-   "code": "3939",
-   "name": "株式会社カナミックネットワーク",
-   "exch": "東",
-   "title": "有価証券報告書－第26期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOIL",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOJR",
-   "date": "2026-12-17",
-   "time": "14:35",
-   "code": "6338",
-   "name": "株式会社タカトリ",
-   "exch": "東",
-   "title": "有価証券報告書－第70期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJR",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOEX",
-   "date": "2026-12-17",
-   "time": "14:19",
-   "code": "9823",
-   "name": "株式会社マミーマートホールディングス",
-   "exch": "東",
-   "title": "有価証券報告書－第61期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOEX",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOJQ",
-   "date": "2026-12-17",
-   "time": "13:54",
-   "code": "4051",
-   "name": "ＧＭＯフィナンシャルゲート株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJQ",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOOA",
-   "date": "2026-12-17",
-   "time": "13:38",
-   "code": "7760",
-   "name": "ＩＭＶ株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第80期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOOA",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZOOR",
-   "date": "2026-12-17",
-   "time": "13:25",
-   "code": "6965",
-   "name": "浜松ホトニクス株式会社",
-   "exch": "東",
-   "title": "有価証券報告書－第79期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOOR",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOL0",
-   "date": "2026-12-17",
-   "time": "13:01",
-   "code": "4754",
-   "name": "株式会社トスネット",
-   "exch": "東",
-   "title": "有価証券報告書－第50期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOL0",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301610",
-   "date": "2026-12-17",
-   "time": "13:00",
-   "code": "376A",
-   "name": "米債７－１０ヘ有７５",
-   "exch": "東",
-   "title": "NEXT FUNDS ブルームバーグ米国国債（7-10年）インデックス（75％為替ヘッジあり）連動型上場投信 決算短信",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598152.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "tdnet-1301602",
-   "date": "2026-12-17",
-   "time": "12:00",
-   "code": "7527",
-   "name": "株式会社システムソフト",
-   "exch": "東",
-   "title": "（訂正・数値データ訂正）「2026年9月期 決算短信[日本基準]（連結）」の一部訂正について",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598203.pdf",
-   "src": "TDnet",
-   "hasXbrl": true,
-   "genre": "kessan",
-   "tags": [
-    "決算短信"
-   ],
-   "isCorrection": true,
-   "market": "スタンダード"
-  },
-  {
-   "id": "prtimes-0a0a5a1181d0",
-   "date": "2026-12-17",
-   "time": "11:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "2026年の日本M&A市場、取引件数は過去最高水準へ｜フーリハン・ローキーが市場動向を総括",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000016.000142899.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "edinet-S100ZOLA",
-   "date": "2026-12-17",
-   "time": "10:40",
-   "code": "7792",
-   "name": "株式会社コラントッテ",
-   "exch": "東",
-   "title": "有価証券報告書－第29期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOLA",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "グロース"
-  },
-  {
-   "id": "edinet-S100ZOAA",
-   "date": "2026-12-17",
-   "time": "10:35",
-   "code": "7800",
-   "name": "株式会社アミファ",
-   "exch": "東",
-   "title": "有価証券報告書－第56期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOAA",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "edinet-S100ZMLR",
-   "date": "2026-12-17",
-   "time": "10:00",
-   "code": "8151",
-   "name": "株式会社東陽テクニカ",
-   "exch": "東",
-   "title": "有価証券報告書－第74期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMLR",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "プライム"
-  },
-  {
-   "id": "edinet-S100ZOFE",
-   "date": "2026-12-17",
-   "time": "09:35",
-   "code": "2917",
-   "name": "株式会社大森屋",
-   "exch": "東",
-   "title": "有価証券報告書－第73期(2025/10/01－2026/09/30)",
-   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOFE",
-   "src": "EDINET",
-   "genre": "kessan",
-   "tags": [
-    "有価証券報告書"
-   ],
-   "isCorrection": false,
-   "market": "スタンダード"
-  },
-  {
-   "id": "tdnet-1301572",
-   "date": "2026-12-17",
-   "time": "08:00",
-   "code": "680A",
-   "name": "パイフォトニクス",
-   "exch": "名",
-   "title": "事業計画及び成長可能性に関する事項",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216598026.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "chukei",
-   "tags": [
-    "成長可能性に関する事項"
-   ],
-   "isCorrection": false,
-   "market": "地方"
-  },
-  {
-   "id": "tdnet-1301570",
-   "date": "2026-12-17",
-   "time": "08:00",
-   "code": "677A",
-   "name": "Ｇ－ＦＯＬＩＯ",
-   "exch": "東",
-   "title": "事業計画及び成長可能性に関する事項",
-   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261215597363.pdf",
-   "src": "TDnet",
-   "hasXbrl": false,
-   "genre": "chukei",
-   "tags": [
-    "成長可能性に関する事項"
-   ],
-   "isCorrection": false,
-   "market": "不明"
-  },
-  {
-   "id": "prtimes-de2a79651a59",
-   "date": "2026-12-17",
-   "time": "04:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "資本業務提携"
-   ],
-   "title": "「wabi」「MAISON AMATERAS」を率いる株式会社AMATERAS、V inc.と資本業務提携を締結　次の成長ステージへ",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000021.000110066.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-ddfc8b0d5a31",
-   "date": "2026-12-17",
-   "time": "04:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "クラスフォックス、業界特化型「Vertical AI SaaS」で中小M&A・金融領域のAX推進を本格化 ── KRコンサルティングとのバリューアップDX「VALDOCK」の取り組みから得た知見を公開",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000008.000075374.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-97b67f228f4f",
-   "date": "2026-12-17",
-   "time": "04:40",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "資本業務提携"
-   ],
-   "title": "V inc.、AMATERAS inc.と資本業務提携を締結　日本の美意識を宿すブランドを、国内から世界の日常へ",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000012.000133753.html",
-   "src": "PR TIMES",
-   "isCorrection": false
-  },
-  {
-   "id": "prtimes-23681da8e937",
-   "date": "2026-12-17",
-   "time": "04:10",
-   "code": "—",
-   "name": "PR TIMES掲載",
-   "market": "—",
-   "exch": "—",
-   "genre": "news",
-   "tags": [
-    "M&A"
-   ],
-   "title": "【新コンテンツ開始】M&A後の統合プロセスを深掘りする連載「成約のその先」を公式noteで公開",
-   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000401.000034249.html",
    "src": "PR TIMES",
    "isCorrection": false
   }

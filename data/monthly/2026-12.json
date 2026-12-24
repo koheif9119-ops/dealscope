@@ -1,5 +1,229 @@
 [
  {
+  "id": "edinet-S100ZQGS",
+  "date": "2026-12-24",
+  "time": "11:51",
+  "code": "9342",
+  "name": "株式会社スマサポ",
+  "exch": "東",
+  "title": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQGS",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "prtimes-e902b2632195",
+  "date": "2026-12-24",
+  "time": "11:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "創業60周年の塗料ディーラー 三興塗料（東京）、沖縄・那覇で70年以上続く塗料販売店「丸喜ペイント」を事業承継",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000003.000147804.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-a9d0ded5c6dd",
+  "date": "2026-12-24",
+  "time": "11:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "日経メディカルとアイリス「Evidence Finder」が連携 ― 両社が資本業務提携を開始",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000115.000035813.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "edinet-S100ZQBX",
+  "date": "2026-12-24",
+  "time": "11:30",
+  "code": "3674",
+  "name": "株式会社オークファン",
+  "exch": "東",
+  "title": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQBX",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "グロース"
+ },
+ {
+  "id": "edinet-S100ZQAQ",
+  "date": "2026-12-24",
+  "time": "11:26",
+  "code": "6703",
+  "name": "沖電気工業株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第102期(2025/04/01－2026/03/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQAQ",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1302814",
+  "date": "2026-12-24",
+  "time": "11:00",
+  "code": "9334",
+  "name": "アイビスＨＤ",
+  "exch": "名",
+  "title": "(数値データ追加)「2026年10月期決算短信〔日本基準〕(連結)」における数値データ(XBRL)について",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501945.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "地方"
+ },
+ {
+  "id": "tdnet-1302811",
+  "date": "2026-12-24",
+  "time": "11:00",
+  "code": "382A",
+  "name": "ｉＦ米国債３５Ｈ有",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502348.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1302810",
+  "date": "2026-12-24",
+  "time": "11:00",
+  "code": "381A",
+  "name": "ｉＦ米国債３５Ｈ無",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502338.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "prtimes-96d61ac4b8c5",
+  "date": "2026-12-24",
+  "time": "10:41",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "経営統合"
+  ],
+  "title": "GO TODAY SHAiRE SALON、原宿・表参道発のサロンブランド「Null」を運営する株式会社Nullと経営統合　Null代表取締役・松岡諒氏がGO TODAY社の取締役に就任",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000084.000036994.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-db052bec8bf6",
+  "date": "2026-12-24",
+  "time": "10:30",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "資本業務提携"
+  ],
+  "title": "sizebook、スペクトラムと資本業務提携。同社がアフィリエイト広告で培った知見を活かし、ディスプレイ広告の成果改善をさらに強化。",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000032.000084542.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "edinet-S100ZQ6W",
+  "date": "2026-12-24",
+  "time": "10:29",
+  "code": "4188",
+  "name": "三菱ケミカルグループ株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第21期(2025/04/01－2026/03/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ6W",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZQ72",
+  "date": "2026-12-24",
+  "time": "10:08",
+  "code": "4188",
+  "name": "三菱ケミカルグループ株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第20期(2024/04/01－2025/03/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ72",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZQEZ",
+  "date": "2026-12-24",
+  "time": "09:52",
+  "code": "4765",
+  "name": "ＳＢＩグローバルアセットマネジメント株式会社",
+  "exch": "東",
+  "title": "訂正有価証券報告書－第29期(2025/04/01－2026/03/31)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQEZ",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": true,
+  "market": "プライム"
+ },
+ {
   "id": "tdnet-1302789",
   "date": "2026-12-23",
   "time": "20:00",
