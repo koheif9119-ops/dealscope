@@ -1,6 +1,145 @@
 {
- "updatedAt": "2026-12-25T11:52:35+09:00",
+ "updatedAt": "2026-12-25T13:30:06+09:00",
  "items": [
+  {
+   "id": "tdnet-1303115",
+   "date": "2026-12-25",
+   "time": "13:00",
+   "code": "8591",
+   "name": "オリックス株式会社",
+   "exch": "東",
+   "title": "オリックス株式会社の子会社（OPI・ITホールディングス株式会社）によるアイビーシー株式会社（証券コード：3920）に対する公開買付けの結果について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261221500333.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303108",
+   "date": "2026-12-25",
+   "time": "13:00",
+   "code": "3333",
+   "name": "株式会社あさひ",
+   "exch": "東",
+   "title": "2027年２月期 第３四半期　決算短信〔日本基準〕(非連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503409.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303106",
+   "date": "2026-12-25",
+   "time": "12:30",
+   "code": "3691",
+   "name": "株式会社デジタルプラス",
+   "exch": "東",
+   "title": "(訂正・数値データ訂正)「2024 年９月期 第３四半期決算短信〔ＩＦＲＳ〕（連結）」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223500415.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZQQB",
+   "date": "2026-12-25",
+   "time": "12:24",
+   "code": "3691",
+   "name": "株式会社デジタルプラス",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第21期(2024/10/01－2025/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQQB",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZQQA",
+   "date": "2026-12-25",
+   "time": "12:21",
+   "code": "3691",
+   "name": "株式会社デジタルプラス",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第20期(2023/10/01－2024/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQQA",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "グロース"
+  },
+  {
+   "id": "edinet-S100ZQQ4",
+   "date": "2026-12-25",
+   "time": "12:03",
+   "code": "3691",
+   "name": "株式会社デジタルプラス",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第19期(2022/10/01－2023/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQQ4",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "グロース"
+  },
+  {
+   "id": "prtimes-7377d12193c9",
+   "date": "2026-12-25",
+   "time": "11:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "子会社化"
+   ],
+   "title": "フルッタフルッタ、プロテイン・健康食品開発のREDAS株式会社を連結子会社化へ～アサイー×機能性素材でプロテイン・ウェルネス市場へ本格展開～",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000282.000024416.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-f195ca63808c",
+   "date": "2026-12-25",
+   "time": "11:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "AGBIOTECHとQFF、資本業務提携を締結。",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000076.000130495.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
   {
    "id": "tdnet-1303085",
    "date": "2026-12-25",
@@ -178,6 +317,23 @@
    ],
    "isCorrection": false,
    "market": "不明"
+  },
+  {
+   "id": "prtimes-4571a70a3c6f",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "LTS、シンガポールのArkadiahと資本業務提携",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000446.000032743.html",
+   "src": "PR TIMES",
+   "isCorrection": false
   },
   {
    "id": "edinet-S100ZQH5",
