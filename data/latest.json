@@ -1,6 +1,1458 @@
 {
- "updatedAt": "2026-12-25T13:30:06+09:00",
+ "updatedAt": "2026-12-25T20:44:46+09:00",
  "items": [
+  {
+   "id": "prtimes-ef46346bddf2",
+   "date": "2026-12-25",
+   "time": "19:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "マネーフォワードエックスがJCB・オリコ・中国銀行と資本業務提携契約を締結",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000001739.000008962.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1303400",
+   "date": "2026-12-25",
+   "time": "18:01",
+   "code": "648A",
+   "name": "Ｇ－ルクレ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225504116.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1303396",
+   "date": "2026-12-25",
+   "time": "17:30",
+   "code": "9335",
+   "name": "Ｐ－テクノＣ",
+   "exch": "東",
+   "title": "(再訂正)「2026年9月期　決算短信〔日本基準〕(非連結)」の一部訂正について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503025.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "不明"
+  },
+  {
+   "id": "prtimes-c44b2a6af6ab",
+   "date": "2026-12-25",
+   "time": "17:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "マネーフォワードエックスと戦略的な資本業務提携を締結 ～ＪＣＢ・オリコと株主に参画　総合金融の構築を加速～",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000300.000166651.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-bf2af944c54e",
+   "date": "2026-12-25",
+   "time": "17:15",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "マークスライフグループとミツカルが業務提携　不動産・相続・M&A・経営支援を掛け合わせ、企業・経営者・個人の課題をワンストップで支援",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000100.000054696.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZPPS",
+   "date": "2026-12-25",
+   "time": "17:06",
+   "code": "9259",
+   "name": "株式会社タカヨシホールディングス",
+   "exch": "東",
+   "title": "有価証券報告書－第57期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPPS",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303384",
+   "date": "2026-12-25",
+   "time": "17:00",
+   "code": "259A",
+   "name": "株式会社ケイ・ウノ",
+   "exch": "名",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503891.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "edinet-S100ZQ9V",
+   "date": "2026-12-25",
+   "time": "16:56",
+   "code": "368A",
+   "name": "株式会社北里コーポレーション",
+   "exch": "東",
+   "title": "訂正有価証券報告書－第19期(2025/04/01－2026/03/31)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ9V",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZQSZ",
+   "date": "2026-12-25",
+   "time": "16:51",
+   "code": "3691",
+   "name": "株式会社デジタルプラス",
+   "exch": "東",
+   "title": "有価証券報告書－第22期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQSZ",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "prtimes-f8135ebb4ad5",
+   "date": "2026-12-25",
+   "time": "16:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "経営統合"
+   ],
+   "title": "ホームセンター大手のアークランズとジョイフル本田が経営統合に関する最終合意を締結",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000207.000082655.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-ebb383345ba3",
+   "date": "2026-12-25",
+   "time": "16:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "BMC、2026年の活動を振り返り。経営者の学びから企業価値向上・事業承継まで、支援の機会を拡充",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000008.000158673.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-42b60a612db4",
+   "date": "2026-12-25",
+   "time": "16:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "子会社化"
+   ],
+   "title": "株式会社Lifebookの株式取得（子会社化）完了に関するお知らせ",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000445.000030691.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1303381",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7946",
+   "name": "株式会社光陽社",
+   "exch": "名",
+   "title": "カワセコンピュータサプライ株式会社との資本業務提携に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503760.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303379",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7870",
+   "name": "福島印刷株式会社",
+   "exch": "名",
+   "title": "自己株式取得及び自己株式立会外買付取引（N-NET３）による自己株式の買付けに関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225504055.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "tdnet-1303378",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7851",
+   "name": "カワセコンピュータサプライ株式会社",
+   "exch": "福",
+   "title": "資本業務提携及び第三者割当による自己株式の処分に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503982.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303377",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7727",
+   "name": "株式会社オーバル",
+   "exch": "東",
+   "title": "連結子会社株式の追加取得による完全子会社化に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503357.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303376",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7727",
+   "name": "株式会社オーバル",
+   "exch": "東",
+   "title": "完全子会社間の吸収合併に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503327.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "吸収合併"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303374",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7545",
+   "name": "株式会社西松屋チェーン",
+   "exch": "東",
+   "title": "自己株式取得に係る事項の決定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503689.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303373",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "7545",
+   "name": "株式会社西松屋チェーン",
+   "exch": "東",
+   "title": "2027年２月期 第３四半期決算短信〔日本基準〕(連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222501132.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303369",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "3840",
+   "name": "パス株式会社",
+   "exch": "東",
+   "title": "中期経営計画策定のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225504062.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303362",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "1813",
+   "name": "株式会社不動テトラ",
+   "exch": "東",
+   "title": "鹿島建設株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503999.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303361",
+   "date": "2026-12-25",
+   "time": "16:30",
+   "code": "1812",
+   "name": "鹿島建設株式会社",
+   "exch": "東",
+   "title": "株式会社不動テトラ株式（証券コード：1813）に対する公開買付けの開始に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501216.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303357",
+   "date": "2026-12-25",
+   "time": "16:20",
+   "code": "8798",
+   "name": "株式会社アドバンスクリエイト",
+   "exch": "東",
+   "title": "（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503823.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": true,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZQNX",
+   "date": "2026-12-25",
+   "time": "16:20",
+   "code": "3726",
+   "name": "株式会社フォーシーズＨＤ",
+   "exch": "東",
+   "title": "有価証券報告書－第24期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQNX",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "edinet-S100ZQN6",
+   "date": "2026-12-25",
+   "time": "16:18",
+   "code": "648A",
+   "name": "株式会社ルクレ",
+   "exch": "—",
+   "title": "有価証券報告書－第32期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQN6",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "edinet-S100ZQV8",
+   "date": "2026-12-25",
+   "time": "16:17",
+   "code": "2652",
+   "name": "株式会社まんだらけ",
+   "exch": "東",
+   "title": "有価証券報告書－第40期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQV8",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "edinet-S100ZQRU",
+   "date": "2026-12-25",
+   "time": "16:03",
+   "code": "4445",
+   "name": "リビン・テクノロジーズ株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第23期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQRU",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303353",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "9713",
+   "name": "株式会社ロイヤルホテル",
+   "exch": "東",
+   "title": "資本業務提携終了等及び決算に関する説明会資料",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501428.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303352",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "9418",
+   "name": "株式会社Ｕ－ＮＥＸＴ　ＨＯＬＤＩＮＧＳ",
+   "exch": "東",
+   "title": "株式会社USEN FINANCIALの株式取得による子会社化に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503879.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303349",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "8361",
+   "name": "株式会社　大垣共立銀行",
+   "exch": "東",
+   "title": "自己株式取得に係る事項の決定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599116.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303345",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "7347",
+   "name": "株式会社マーキュリアホールディングス",
+   "exch": "東",
+   "title": "SMTBリース株式会社等との資本業務提携に関する基本契約書締結のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503241.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "資本業務提携"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303341",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "6198",
+   "name": "株式会社キャリア",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501735.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303336",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "6104",
+   "name": "芝浦機械株式会社",
+   "exch": "東",
+   "title": "（開示事項の変更）「Moore Nanotechnology Systems, LLCの持分取得（子会社化）に 関するお知らせ」の日程変更に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503014.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303331",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "5820",
+   "name": "株式会社三ッ星",
+   "exch": "東",
+   "title": "（開示の経過）系統用蓄電所の一次調整力市場への参入及び本格稼働開始に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502744.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "release",
+   "tags": [
+    "参入"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303329",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "4415",
+   "name": "株式会社ブロードエンタープライズ",
+   "exch": "東",
+   "title": "（開示事項の経過）合同会社伊豆民泊の完全子会社化の完了に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503122.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303323",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "3359",
+   "name": "株式会社ｃｏｔｔａ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598707.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303321",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "3156",
+   "name": "株式会社レスター",
+   "exch": "東",
+   "title": "東芝デバイス株式会社の株式の取得（連結子会社化）に関する株式譲渡契約締結及び特定子会社の異動に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502878.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化",
+    "株式譲渡",
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303315",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "code": "275A",
+   "name": "ハンワホームズ株式会社",
+   "exch": "名",
+   "title": "2027年２月期第３四半期決算短信〔日本基準〕(連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503649.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "edinet-S100ZQPX",
+   "date": "2026-12-25",
+   "time": "15:31",
+   "code": "335A",
+   "name": "株式会社ミライロ",
+   "exch": "東",
+   "title": "有価証券報告書－第17期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQPX",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303309",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "9842",
+   "name": "アークランズ株式会社",
+   "exch": "東",
+   "title": "株式会社ジョイフル本田とアークランズ株式会社の経営統合契約締結及び株式移転計画作成に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503361.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "経営統合",
+    "株式移転"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303284",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "8233",
+   "name": "株式会社髙島屋",
+   "exch": "東",
+   "title": "2027年2月期 第3四半期 決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222500599.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303283",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "8217",
+   "name": "株式会社オークワ",
+   "exch": "東",
+   "title": "2027年２月期第３四半期決算短信〔日本基準〕(連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501645.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303282",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "8093",
+   "name": "極東貿易株式会社",
+   "exch": "東",
+   "title": "完全子会社の吸収合併に伴う特別損失（抱合せ株式消滅差損）の計上に関するお知らせ（個別決算）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261217598727.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "吸収合併"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303277",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "7965",
+   "name": "象印マホービン株式会社",
+   "exch": "東",
+   "title": "2026年11月期 決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261222501107.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303276",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "7870",
+   "name": "福島印刷株式会社",
+   "exch": "名",
+   "title": "2027年８月期第１四半期決算短信〔日本基準〕(非連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503469.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "tdnet-1303272",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "7630",
+   "name": "株式会社壱番屋",
+   "exch": "東",
+   "title": "2027年2月期 第3四半期決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503362.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303271",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "7447",
+   "name": "ナガイレーベン株式会社",
+   "exch": "東",
+   "title": "2027年８月期 第１四半期決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503397.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303255",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "657A",
+   "name": "Ｇ－ＨｉＪｏＪｏ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503561.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1303249",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "6264",
+   "name": "株式会社マルマエ",
+   "exch": "東",
+   "title": "2027年8月期 第1四半期決算短信[日本基準](連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503743.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303248",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "6186",
+   "name": "株式会社一蔵",
+   "exch": "東",
+   "title": "中期経営計画策定に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503602.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303244",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "6083",
+   "name": "ＥＲＩホールディングス株式会社",
+   "exch": "東",
+   "title": "2027年５月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599679.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303238",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "5532",
+   "name": "株式会社リアルゲイト",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503772.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303224",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4479",
+   "name": "株式会社マクアケ",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503033.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303222",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4445",
+   "name": "リビン・テクノロジーズ株式会社",
+   "exch": "東",
+   "title": "株式の取得（子会社化）及び募集株式の引受け（特定子会社の異動）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503799.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化",
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303221",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4445",
+   "name": "リビン・テクノロジーズ株式会社",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503802.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303219",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4442",
+   "name": "バルテス・ホールディングス株式会社",
+   "exch": "東",
+   "title": "株式会社Lifebookの株式取得（子会社化）完了に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503174.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303218",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "441A",
+   "name": "ＮＥ株式会社",
+   "exch": "東",
+   "title": "事業譲受に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503678.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "事業譲受"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303216",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4308",
+   "name": "株式会社Ｊストリーム",
+   "exch": "東",
+   "title": "株式会社グループ・ティーの株式の取得（子会社化）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503273.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303212",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4060",
+   "name": "ｒａｋｕｍｏ株式会社",
+   "exch": "東",
+   "title": "連結子会社の異動を伴う株式の譲渡に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501359.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303209",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "4060",
+   "name": "ｒａｋｕｍｏ株式会社",
+   "exch": "東",
+   "title": "連結子会社に係る減損損失の計上、株式譲渡及び通期予想の修正等について（補足説明資料）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503157.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式譲渡"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303206",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "3994",
+   "name": "株式会社マネーフォワード",
+   "exch": "東",
+   "title": "連結子会社の異動（株式譲渡、第三者割当増資）および特別利益の計上見込みに関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503693.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式譲渡",
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303199",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "3723",
+   "name": "日本ファルコム株式会社",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503163.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303190",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "3321",
+   "name": "ミタチ産業株式会社",
+   "exch": "東",
+   "title": "2027年５月期　第２四半期（中間期）決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503438.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303189",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "3191",
+   "name": "株式会社ジョイフル本田",
+   "exch": "東",
+   "title": "株式会社ジョイフル本田とアークランズ株式会社の経営統合契約締結及び株式移転計画作成に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223501939.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "経営統合",
+    "株式移転"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303184",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "3086",
+   "name": "Ｊ．フロント　リテイリング株式会社",
+   "exch": "東",
+   "title": "2027年２月期　第３四半期決算短信〔ＩＦＲＳ〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503577.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303178",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2927",
+   "name": "株式会社ＡＦＣ－ＨＤアムスライフサイエンス",
+   "exch": "東",
+   "title": "（開示事項の経過）簡易株式交換による株式会社さいか屋の完全子会社化完了のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503571.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化",
+    "株式交換"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303177",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2778",
+   "name": "パレモ・ホールディングス株式会社",
+   "exch": "東",
+   "title": "2027年２月期　第３四半期決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503283.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303176",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2742",
+   "name": "株式会社ハローズ",
+   "exch": "東",
+   "title": "2027年２月期　第３四半期決算短信〔日本基準〕（非連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503373.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303173",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2492",
+   "name": "株式会社インフォマート",
+   "exch": "東",
+   "title": "次期中期経営計画の公表時期変更に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503407.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303172",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2483",
+   "name": "株式会社翻訳センター",
+   "exch": "東",
+   "title": "当社連結子会社における事業譲受に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503369.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "事業譲受"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303169",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "2334",
+   "name": "株式会社イオレ",
+   "exch": "東",
+   "title": "（開示事項の経過）シンエネルギー開発株式会社との業務提携に関する進捗のお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503830.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "release",
+   "tags": [
+    "業務提携"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303165",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "code": "1333",
+   "name": "Ｕｍｉｏｓ株式会社",
+   "exch": "東",
+   "title": "株式取得（完全子会社化）に伴う 財務上の特約が付された金銭消費貸借契約の締結に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502336.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303150",
+   "date": "2026-12-25",
+   "time": "15:00",
+   "code": "7921",
+   "name": "株式会社ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
+   "exch": "東",
+   "title": "2027年５月期　第２四半期決算短信〔日本基準〕（連結）",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261223502143.pdf",
+   "src": "TDnet",
+   "hasXbrl": true,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "prtimes-a4e95022ec95",
+   "date": "2026-12-25",
+   "time": "14:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "建築・製造分野を支える3D設計ソフト「Rhinoceros」を国内で約30年展開するアプリクラフトを承継",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000043.000175284.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1303132",
+   "date": "2026-12-25",
+   "time": "14:30",
+   "code": "5721",
+   "name": "エスクリプトエナジー株式会社",
+   "exch": "東",
+   "title": "中期経営計画の取下げに関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503846.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303119",
+   "date": "2026-12-25",
+   "time": "14:15",
+   "code": "4068",
+   "name": "ベイシス株式会社",
+   "exch": "東",
+   "title": "（開示事項の変更）第一防災株式会社の株式の取得（子会社化）に係る取得価額および譲渡実行予定日、ならびに借入条件等の変更に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503813.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303126",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "code": "5658",
+   "name": "日亜鋼業株式会社",
+   "exch": "東",
+   "title": "完全子会社の吸収合併（簡易合併・略式合併）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503272.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "吸収合併"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303124",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "code": "4205",
+   "name": "日本ゼオン株式会社",
+   "exch": "東",
+   "title": "子会社の吸収合併（簡易合併・略式合併）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261218599624.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "吸収合併"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303123",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "code": "3920",
+   "name": "アイビーシー株式会社",
+   "exch": "東",
+   "title": "当社株券等に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主並びに主要株主の異動に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224503139.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303116",
+   "date": "2026-12-25",
+   "time": "13:40",
+   "code": "2371",
+   "name": "株式会社カカクコム",
+   "exch": "東",
+   "title": "「BCPE Blitz Cayman, L.P.による当社株券等に対する公開買付けの開始予定に関するお知らせ」に係る状況（2026年12月25日時点）についてのお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503765.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "公開買付け"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "edinet-S100ZQ26",
+   "date": "2026-12-25",
+   "time": "13:29",
+   "code": "253A",
+   "name": "株式会社ＥＴＳグループ",
+   "exch": "東",
+   "title": "有価証券報告書－第2期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQ26",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
   {
    "id": "tdnet-1303115",
    "date": "2026-12-25",
