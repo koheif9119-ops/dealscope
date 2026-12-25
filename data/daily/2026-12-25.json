@@ -1,0 +1,197 @@
+[
+ {
+  "id": "tdnet-1303085",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "580A",
+  "name": "ＧＸ銅ビジネス",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月26日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503465.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303084",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "579A",
+  "name": "ＧＸ銀ビジネス",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月26日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503455.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303083",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "578A",
+  "name": "ＧＸシルバーＨ",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月26日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503445.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303082",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "577A",
+  "name": "ＧＸシルバー",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月26日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503429.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303080",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "468A",
+  "name": "ＧＸＵＳ社債",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503425.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303079",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "467A",
+  "name": "ＧＸＵＳ社債Ｈ",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503412.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303076",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "283A",
+  "name": "ＧＸＵＳテック配貴族",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503405.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "tdnet-1303075",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "code": "282A",
+  "name": "ＧＸ半導体１０日株",
+  "exch": "東",
+  "title": "2026年11月期（2026年5月11日～2026年11月10日）決算短信",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261225503400.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "edinet-S100ZMNS",
+  "date": "2026-12-25",
+  "time": "10:54",
+  "code": "1773",
+  "name": "ワイ・ティー・エル・コーポレーション・バーハッド",
+  "exch": "東",
+  "title": "有価証券報告書",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMNS",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZPZI",
+  "date": "2026-12-25",
+  "time": "10:22",
+  "code": "242A",
+  "name": "株式会社リプライオリティ",
+  "exch": "—",
+  "title": "有価証券報告書－第29期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPZI",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
+  "id": "edinet-S100ZQH5",
+  "date": "2026-12-25",
+  "time": "09:01",
+  "code": "3920",
+  "name": "アイビーシー株式会社",
+  "exch": "東",
+  "title": "有価証券報告書－第24期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQH5",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ }
+]
