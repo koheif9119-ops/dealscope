@@ -1,6 +1,233 @@
 {
- "updatedAt": "2026-12-28T11:37:43+09:00",
+ "updatedAt": "2026-12-28T13:37:11+09:00",
  "items": [
+  {
+   "id": "prtimes-c3dc6ea8e8e1",
+   "date": "2026-12-28",
+   "time": "13:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000076.000183816.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-5934a49f7e20",
+   "date": "2026-12-28",
+   "time": "13:10",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "日経BPと医療AIのアイリスが資本業務提携を締結",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000395.000041279.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZQYH",
+   "date": "2026-12-28",
+   "time": "13:08",
+   "code": "3710",
+   "name": "ジョルダン株式会社",
+   "exch": "東",
+   "title": "有価証券報告書－第47期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQYH",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303452",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "code": "2882",
+   "name": "株式会社イートアンドホールディングス",
+   "exch": "東",
+   "title": "固定資産（九州新工場）の竣工に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504424.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "release",
+   "tags": [
+    "新工場"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303450",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "code": "1571",
+   "name": "ＮＦ日経インバ",
+   "exch": "東",
+   "title": "NEXT FUNDS 日経平均インバース・インデックス連動型上場投信 中間決算短信",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504297.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1303449",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "code": "1570",
+   "name": "ＮＦ日経レバ",
+   "exch": "東",
+   "title": "NEXT FUNDS 日経平均レバレッジ・インデックス連動型上場投信 中間決算短信",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504299.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "tdnet-1303448",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "code": "1357",
+   "name": "ＮＦ日経ダブインバ",
+   "exch": "東",
+   "title": "NEXT FUNDS 日経平均ダブルインバース・インデックス連動型上場投信 中間決算短信",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504302.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "kessan",
+   "tags": [
+    "決算短信"
+   ],
+   "isCorrection": false,
+   "market": "不明"
+  },
+  {
+   "id": "prtimes-ffd3ca9dd587",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "帝国不動産、アイエムエムフードサービスと資本業務提携",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000217.000057958.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-f6d0ed4bd66d",
+   "date": "2026-12-28",
+   "time": "12:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "子会社化"
+   ],
+   "title": "SNSプロモーション会社の連結子会社化に関するお知らせ",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000130.000023398.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-2d760f0f7c15",
+   "date": "2026-12-28",
+   "time": "12:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "事業承継の提案をこのボードから始める。税理士・会計事務所向け「AI株価算定ツール」に新機能「承継ボード」搭載",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000005.000190917.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "edinet-S100ZQYA",
+   "date": "2026-12-28",
+   "time": "11:51",
+   "code": "3067",
+   "name": "株式会社東京一番フーズ",
+   "exch": "東",
+   "title": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
+   "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQYA",
+   "src": "EDINET",
+   "genre": "kessan",
+   "tags": [
+    "有価証券報告書"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303435",
+   "date": "2026-12-28",
+   "time": "11:45",
+   "code": "3634",
+   "name": "株式会社ソケッツ",
+   "exch": "東",
+   "title": "本日開示関係資料 SNSプロモーション会社子会社化～IPコンテンツ関連事業進捗状況",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504381.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303434",
+   "date": "2026-12-28",
+   "time": "11:45",
+   "code": "3634",
+   "name": "株式会社ソケッツ",
+   "exch": "東",
+   "title": "SNSプロモーション会社の連結子会社化に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502756.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
   {
    "id": "prtimes-b0807874f12d",
    "date": "2026-12-28",
@@ -52,6 +279,23 @@
    ],
    "isCorrection": false,
    "market": "スタンダード"
+  },
+  {
+   "id": "prtimes-6772e265cd0a",
+   "date": "2026-12-28",
+   "time": "10:41",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "事業承継"
+   ],
+   "title": "中小企業の事業承継を大学生が学ぶ！神戸国際大学で三代目後継者を招いた特別講義を開催",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000048.000144618.html",
+   "src": "PR TIMES",
+   "isCorrection": false
   },
   {
    "id": "tdnet-1303426",
