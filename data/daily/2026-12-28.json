@@ -1,0 +1,90 @@
+[
+ {
+  "id": "prtimes-b0807874f12d",
+  "date": "2026-12-28",
+  "time": "11:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "買収"
+  ],
+  "title": "少数株ドットコム、創業者・山中裕　読書会「田中亘『企業買収と防衛策』を読む」を1月12日に開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000627.000158730.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1303429",
+  "date": "2026-12-28",
+  "time": "11:00",
+  "code": "8011",
+  "name": "株式会社三陽商会",
+  "exch": "東",
+  "title": "2027年２月期 第３四半期決算短信〔日本基準〕（連結）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504330.pdf",
+  "src": "TDnet",
+  "hasXbrl": true,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "edinet-S100ZQX7",
+  "date": "2026-12-28",
+  "time": "10:51",
+  "code": "6731",
+  "name": "株式会社ピクセラ",
+  "exch": "東",
+  "title": "有価証券報告書－第45期(2025/10/01－2026/09/30)",
+  "pdfUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQX7",
+  "src": "EDINET",
+  "genre": "kessan",
+  "tags": [
+   "有価証券報告書"
+  ],
+  "isCorrection": false,
+  "market": "スタンダード"
+ },
+ {
+  "id": "tdnet-1303426",
+  "date": "2026-12-28",
+  "time": "10:40",
+  "code": "2871",
+  "name": "株式会社ニチレイ",
+  "exch": "東",
+  "title": "Oasis Management Company Ltd.による当社株式に対する公開買付け検討に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504368.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "prtimes-0a263af73f4d",
+  "date": "2026-12-28",
+  "time": "10:00",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A",
+   "子会社化"
+  ],
+  "title": "金沢の飲食企業・花組、初のM&Aで株式会社and PaBLoを完全子会社化",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000002.000109792.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ }
+]
