@@ -1,5 +1,110 @@
 [
  {
+  "id": "prtimes-c3dc6ea8e8e1",
+  "date": "2026-12-29",
+  "time": "13:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "M&A"
+  ],
+  "title": "『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000076.000183816.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-18b8ba77c0f9",
+  "date": "2026-12-29",
+  "time": "12:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "買収"
+  ],
+  "title": "少数株ドットコム、創業者・山中裕　読書会「飯田秀総『企業買収法の課題』を読む」を1月13日に開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000628.000158730.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-d9ddcafb648a",
+  "date": "2026-12-29",
+  "time": "12:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "少数株ドットコム、創業者・山中裕　読書会「落合康裕『事業承継の経営学』を読む」を2月3日に開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000637.000158730.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "tdnet-1303579",
+  "date": "2026-12-29",
+  "time": "11:10",
+  "code": "2371",
+  "name": "株式会社カカクコム",
+  "exch": "東",
+  "title": "（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261229504766.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "ma",
+  "tags": [
+   "公開買付け"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1303578",
+  "date": "2026-12-29",
+  "time": "10:00",
+  "code": "8306",
+  "name": "株式会社三菱ＵＦＪフィナンシャル・グループ",
+  "exch": "東",
+  "title": "2027年3月期 中間決算短信（連結）＜米国会計基準＞",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261229504782.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "プライム"
+ },
+ {
+  "id": "tdnet-1303571",
+  "date": "2026-12-29",
+  "time": "09:30",
+  "code": "2011",
+  "name": "Ｐｒｉｍｅ日本高配当",
+  "exch": "東",
+  "title": "2026年11月期 決算短信（2026年5月21日～2026年11月20日）",
+  "pdfUrl": "https://www.release.tdnet.info/inbs/140120261229504784.pdf",
+  "src": "TDnet",
+  "hasXbrl": false,
+  "genre": "kessan",
+  "tags": [
+   "決算短信"
+  ],
+  "isCorrection": false,
+  "market": "不明"
+ },
+ {
   "id": "prtimes-c395c76b3e2c",
   "date": "2026-12-28",
   "time": "21:40",
