@@ -1,6 +1,204 @@
 {
- "updatedAt": "2026-12-30T13:48:47+09:00",
+ "updatedAt": "2026-12-30T21:31:12+09:00",
  "items": [
+  {
+   "id": "tdnet-1303684",
+   "date": "2026-12-30",
+   "time": "19:15",
+   "code": "8316",
+   "name": "株式会社三井住友フィナンシャルグループ",
+   "exch": "東",
+   "title": "YES BANK Limited株式の追加取得および三井住友銀行のインド拠点との合併を通じた連結子会社化について",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261224502804.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "prtimes-4e7514b41aa6",
+   "date": "2026-12-30",
+   "time": "15:45",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "【2027年1月1日発足】現場経験ゼロの13店舗オーナーから、M&A・FC選定のプロまで。実店舗を経営する15名の「飲食店経営管理士(R)」による新組織『飲食店経営管理士(R)協会』が誕生",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000038.000146269.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-da68a41fe004",
+   "date": "2026-12-30",
+   "time": "15:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "資本業務提携"
+   ],
+   "title": "ナッジ、メタプラネットと資本業務提携に関する基本合意書を締結",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000373.000073456.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "prtimes-aea49fa1aaec",
+   "date": "2026-12-30",
+   "time": "15:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "買収"
+   ],
+   "title": "ガイドワイア、英hyperexponentialの買収を完了",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000016.000183460.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
+  {
+   "id": "tdnet-1303671",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "code": "9162",
+   "name": "株式会社ブリーチ",
+   "exch": "東",
+   "title": "and beauty株式会社の株式の取得（子会社化）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261230505040.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303662",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "code": "4553",
+   "name": "東和薬品株式会社",
+   "exch": "東",
+   "title": "田辺ファーマ株式会社からの田辺ファーマファクトリー株式会社の株式の取得完了（完全子会社化）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261230505010.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "プライム"
+  },
+  {
+   "id": "tdnet-1303661",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "code": "4487",
+   "name": "株式会社スペースマーケット",
+   "exch": "東",
+   "title": "事業計画及び成長可能性に関する事項",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261230505018.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "成長可能性に関する事項"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303657",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "code": "3137",
+   "name": "株式会社ファンデリー",
+   "exch": "東",
+   "title": "CID事業　中期経営計画（2027年度～2029年度）に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261230504893.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "chukei",
+   "tags": [
+    "中期経営計画"
+   ],
+   "isCorrection": false,
+   "market": "スタンダード"
+  },
+  {
+   "id": "tdnet-1303655",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "code": "2586",
+   "name": "株式会社フルッタフルッタ",
+   "exch": "東",
+   "title": "（開示事項の経過）REDAS株式会社の株式取得（子会社化）完了に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261230505035.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "株式取得",
+    "子会社化"
+   ],
+   "isCorrection": false,
+   "market": "グロース"
+  },
+  {
+   "id": "tdnet-1303644",
+   "date": "2026-12-30",
+   "time": "15:00",
+   "code": "2928",
+   "name": "ＲＩＺＡＰグループ株式会社",
+   "exch": "札",
+   "title": "ネクストホールディングス株式会社の株式の取得（子会社化）及び特定子会社の異動に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504711.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化",
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
+  {
+   "id": "tdnet-1303643",
+   "date": "2026-12-30",
+   "time": "15:00",
+   "code": "2928",
+   "name": "ＲＩＺＡＰグループ株式会社",
+   "exch": "札",
+   "title": "株式会社中山眞琴アーキテクツ及び株式会社離都離音の株式の取得（子会社化）及び特定子会社の異動に関するお知らせ",
+   "pdfUrl": "https://www.release.tdnet.info/inbs/140120261228504713.pdf",
+   "src": "TDnet",
+   "hasXbrl": false,
+   "genre": "ma",
+   "tags": [
+    "子会社化",
+    "子会社の異動"
+   ],
+   "isCorrection": false,
+   "market": "地方"
+  },
   {
    "id": "prtimes-d7bf39ce1165",
    "date": "2026-12-30",
