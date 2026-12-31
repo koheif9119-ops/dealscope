@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-31T12:21:41+09:00",
+ "updatedAt": "2026-12-31T13:53:46+09:00",
  "items": [
+  {
+   "id": "prtimes-c3dc6ea8e8e1",
+   "date": "2026-12-31",
+   "time": "12:40",
+   "code": "—",
+   "name": "PR TIMES掲載",
+   "market": "—",
+   "exch": "—",
+   "genre": "news",
+   "tags": [
+    "M&A"
+   ],
+   "title": "『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ",
+   "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000076.000183816.html",
+   "src": "PR TIMES",
+   "isCorrection": false
+  },
   {
    "id": "prtimes-d9ddcafb648a",
    "date": "2026-12-31",
