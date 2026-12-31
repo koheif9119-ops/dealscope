@@ -1,0 +1,36 @@
+[
+ {
+  "id": "prtimes-d9ddcafb648a",
+  "date": "2026-12-31",
+  "time": "12:10",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "事業承継"
+  ],
+  "title": "少数株ドットコム、創業者・山中裕　読書会「落合康裕『事業承継の経営学』を読む」を2月3日に開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000637.000158730.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ },
+ {
+  "id": "prtimes-b0807874f12d",
+  "date": "2026-12-31",
+  "time": "10:40",
+  "code": "—",
+  "name": "PR TIMES掲載",
+  "market": "—",
+  "exch": "—",
+  "genre": "news",
+  "tags": [
+   "買収"
+  ],
+  "title": "少数株ドットコム、創業者・山中裕　読書会「田中亘『企業買収と防衛策』を読む」を1月12日に開催",
+  "pdfUrl": "https://prtimes.jp/main/html/rd/p/000000627.000158730.html",
+  "src": "PR TIMES",
+  "isCorrection": false
+ }
+]
